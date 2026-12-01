@@ -1,0 +1,18 @@
+INCIDENT   : INC-2202
+TITLE      : orders-app does not start after restart
+OPENED     : 2026-03-12 10:02 IST
+PRIORITY   : P1
+SERVICE    : orders-app v1.3.0
+REPORTED BY: Monitoring alert: orders-app health check DOWN
+
+SYMPTOMS
+- After the scheduled 09:55 restart, orders-app exits within 2 seconds.
+- The same version ran without problems until 09:55.
+
+SCOPE (what is / is not affected)
+- Affected: orders-app on all nodes (restart applied to all).
+- Not affected: payment-service, database, other applications.
+
+RECENT CHANGES (from the change calendar)
+- 2026-03-12 09:50  CHG-881: ops config repository - 'increase payment timeout to 30 seconds'.
+- 2026-03-12 09:55  rolling restart to pick up CHG-881.

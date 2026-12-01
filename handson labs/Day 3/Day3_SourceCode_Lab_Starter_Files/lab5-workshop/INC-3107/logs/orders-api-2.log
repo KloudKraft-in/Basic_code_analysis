@@ -1,0 +1,1102 @@
+2026-03-26T03:30:06.000Z INFO  [orders-api] req=- orders-api 2.4.0 starting on orders-api-2
+2026-03-26T03:30:06.180Z INFO  [orders-api] req=- promotion rules loaded (3 rules)
+2026-03-26T08:00:16.571Z INFO  [orders-api] req=req-239166 POST /api/orders items=1 pin=500081
+2026-03-26T08:00:16.726Z INFO  [orders-api] req=req-239166 order ORD-41002 created total=998
+2026-03-26T08:00:34.558Z INFO  [orders-api] req=req-2d0aca POST /api/orders items=1 pin=600042
+2026-03-26T08:00:34.764Z INFO  [orders-api] req=req-2d0aca order ORD-41006 created total=2499
+2026-03-26T08:00:46.166Z INFO  [orders-api] req=req-96087c POST /api/orders items=2 pin=110017
+2026-03-26T08:00:46.350Z INFO  [orders-api] req=req-96087c order ORD-41008 created total=1497
+2026-03-26T08:00:51.440Z INFO  [orders-api] req=req-6c07a1 POST /api/orders items=1 pin=122002
+2026-03-26T08:00:51.622Z INFO  [orders-api] req=req-6c07a1 order ORD-41009 created total=499
+2026-03-26T08:01:05.576Z INFO  [orders-api] req=req-6dde0b POST /api/orders items=3 pin=560034
+2026-03-26T08:01:05.735Z INFO  [orders-api] req=req-6dde0b order ORD-41012 created total=2998
+2026-03-26T08:01:36.163Z INFO  [orders-api] req=req-7222f2 POST /api/orders items=2 pin=122002
+2026-03-26T08:01:36.287Z INFO  [orders-api] req=req-7222f2 order ORD-41018 created total=3497
+2026-03-26T08:01:41.612Z INFO  [orders-api] req=req-03b48e POST /api/orders items=2 pin=700091
+2026-03-26T08:01:41.774Z INFO  [orders-api] req=req-03b48e order ORD-41019 created total=2998
+2026-03-26T08:02:09.867Z INFO  [orders-api] req=req-b84852 POST /api/orders items=2 pin=560034
+2026-03-26T08:02:10.100Z INFO  [orders-api] req=req-b84852 order ORD-41025 created total=3497
+2026-03-26T08:02:17.312Z INFO  [orders-api] req=req-99f0b8 POST /api/orders items=1 pin=411001
+2026-03-26T08:02:17.509Z INFO  [orders-api] req=req-99f0b8 order ORD-41026 created total=499
+2026-03-26T08:02:42.462Z INFO  [orders-api] req=req-e53781 POST /api/orders items=2 pin=500081
+2026-03-26T08:02:42.593Z INFO  [orders-api] req=req-e53781 order ORD-41030 created total=2998
+2026-03-26T08:02:51.327Z INFO  [orders-api] req=req-f3fd56 POST /api/orders items=1 pin=411001
+2026-03-26T08:02:51.450Z INFO  [orders-api] req=req-f3fd56 order ORD-41032 created total=2998
+2026-03-26T08:02:59.733Z INFO  [orders-api] req=req-102e18 POST /api/orders items=2 pin=400076
+2026-03-26T08:02:59.863Z INFO  [orders-api] req=req-102e18 order ORD-41034 created total=2998
+2026-03-26T08:03:04.601Z INFO  [orders-api] req=req-879a25 POST /api/orders items=1 pin=411001
+2026-03-26T08:03:04.726Z INFO  [orders-api] req=req-879a25 order ORD-41035 created total=1497
+2026-03-26T08:03:21.987Z INFO  [orders-api] req=req-f382e7 POST /api/orders items=2 pin=600042
+2026-03-26T08:03:22.181Z INFO  [orders-api] req=req-f382e7 order ORD-41038 created total=499
+2026-03-26T08:03:54.699Z INFO  [orders-api] req=req-2d7439 POST /api/orders items=2 pin=500081
+2026-03-26T08:03:54.888Z INFO  [orders-api] req=req-2d7439 order ORD-41044 created total=3497
+2026-03-26T08:03:58.762Z INFO  [orders-api] req=req-e35a10 POST /api/orders items=1 pin=400076
+2026-03-26T08:03:58.970Z INFO  [orders-api] req=req-e35a10 order ORD-41045 created total=2998
+2026-03-26T08:04:10.297Z INFO  [orders-api] req=req-3d06c8 POST /api/orders items=1 pin=122002
+2026-03-26T08:04:10.520Z INFO  [orders-api] req=req-3d06c8 order ORD-41048 created total=998
+2026-03-26T08:04:21.792Z INFO  [orders-api] req=req-9d4e94 POST /api/orders items=3 pin=400076
+2026-03-26T08:04:21.947Z INFO  [orders-api] req=req-9d4e94 order ORD-41051 created total=998
+2026-03-26T08:04:42.336Z INFO  [orders-api] req=req-d9e036 POST /api/orders items=1 pin=600042
+2026-03-26T08:04:42.552Z INFO  [orders-api] req=req-d9e036 order ORD-41055 created total=499
+2026-03-26T08:04:53.148Z INFO  [orders-api] req=req-cd1e95 POST /api/orders items=2 pin=122002
+2026-03-26T08:04:53.368Z INFO  [orders-api] req=req-cd1e95 order ORD-41057 created total=2499
+2026-03-26T08:04:56.778Z INFO  [orders-api] req=req-9b3e32 POST /api/orders items=1 pin=411001
+2026-03-26T08:04:57.030Z INFO  [orders-api] req=req-9b3e32 order ORD-41058 created total=1497
+2026-03-26T08:05:00.325Z INFO  [orders-api] req=req-bc794a POST /api/orders items=3 pin=500081
+2026-03-26T08:05:00.573Z INFO  [orders-api] req=req-bc794a order ORD-41059 created total=3497
+2026-03-26T08:05:07.659Z INFO  [orders-api] req=req-688828 POST /api/orders items=2 pin=560034
+2026-03-26T08:05:07.801Z INFO  [orders-api] req=req-688828 order ORD-41060 created total=2499
+2026-03-26T08:05:13.728Z INFO  [orders-api] req=req-f3d679 POST /api/orders items=1 pin=700091
+2026-03-26T08:05:13.889Z INFO  [orders-api] req=req-f3d679 order ORD-41061 created total=499
+2026-03-26T08:05:46.217Z INFO  [orders-api] req=req-69d004 POST /api/orders items=2 pin=122002
+2026-03-26T08:05:46.345Z INFO  [orders-api] req=req-69d004 order ORD-41067 created total=1497
+2026-03-26T08:05:51.735Z INFO  [orders-api] req=req-329549 POST /api/orders items=2 pin=122002
+2026-03-26T08:05:51.900Z INFO  [orders-api] req=req-329549 order ORD-41068 created total=2998
+2026-03-26T08:05:57.030Z INFO  [orders-api] req=req-4af963 POST /api/orders items=3 pin=700091
+2026-03-26T08:05:57.175Z INFO  [orders-api] req=req-4af963 order ORD-41069 created total=1497
+2026-03-26T08:06:01.913Z INFO  [orders-api] req=req-4f3e40 POST /api/orders items=2 pin=110017
+2026-03-26T08:06:02.061Z INFO  [orders-api] req=req-4f3e40 order ORD-41070 created total=2499
+2026-03-26T08:06:14.424Z INFO  [orders-api] req=req-0dd647 POST /api/orders items=1 pin=700091
+2026-03-26T08:06:14.662Z INFO  [orders-api] req=req-0dd647 order ORD-41072 created total=3497
+2026-03-26T08:06:30.477Z INFO  [orders-api] req=req-e76ab2 POST /api/orders items=1 pin=122002
+2026-03-26T08:06:30.714Z INFO  [orders-api] req=req-e76ab2 order ORD-41075 created total=1497
+2026-03-26T08:06:45.335Z INFO  [orders-api] req=req-4bed40 POST /api/orders items=2 pin=560034
+2026-03-26T08:06:45.506Z INFO  [orders-api] req=req-4bed40 order ORD-41078 created total=499
+2026-03-26T08:06:55.074Z INFO  [orders-api] req=req-f3c9dd POST /api/orders items=1 pin=600042
+2026-03-26T08:06:55.302Z INFO  [orders-api] req=req-f3c9dd order ORD-41080 created total=3497
+2026-03-26T08:07:27.177Z INFO  [orders-api] req=req-cc6fb8 POST /api/orders items=2 pin=560034
+2026-03-26T08:07:27.303Z INFO  [orders-api] req=req-cc6fb8 order ORD-41085 created total=1497
+2026-03-26T08:07:37.456Z INFO  [orders-api] req=req-ff672a POST /api/orders items=3 pin=500081
+2026-03-26T08:07:37.603Z INFO  [orders-api] req=req-ff672a order ORD-41087 created total=2499
+2026-03-26T08:07:42.655Z INFO  [orders-api] req=req-188afd POST /api/orders items=2 pin=500081
+2026-03-26T08:07:42.913Z INFO  [orders-api] req=req-188afd order ORD-41088 created total=998
+2026-03-26T08:08:05.829Z INFO  [orders-api] req=req-2d273f POST /api/orders items=2 pin=500081
+2026-03-26T08:08:06.056Z INFO  [orders-api] req=req-2d273f order ORD-41093 created total=2499
+2026-03-26T08:08:10.181Z INFO  [orders-api] req=req-ffc228 POST /api/orders items=2 pin=400076
+2026-03-26T08:08:10.362Z INFO  [orders-api] req=req-ffc228 order ORD-41094 created total=998
+2026-03-26T08:08:15.925Z INFO  [orders-api] req=req-27b3a7 POST /api/orders items=1 pin=560034
+2026-03-26T08:08:16.118Z INFO  [orders-api] req=req-27b3a7 order ORD-41095 created total=2499
+2026-03-26T08:08:29.456Z INFO  [orders-api] req=req-a97a91 POST /api/orders items=2 pin=411001
+2026-03-26T08:08:29.626Z INFO  [orders-api] req=req-a97a91 order ORD-41098 created total=1497
+2026-03-26T08:09:07.122Z INFO  [orders-api] req=req-27d93d POST /api/orders items=2 pin=560034
+2026-03-26T08:09:07.318Z INFO  [orders-api] req=req-27d93d order ORD-41106 created total=2998
+2026-03-26T08:09:12.080Z INFO  [orders-api] req=req-416c19 POST /api/orders items=2 pin=600042
+2026-03-26T08:09:15.130Z ERROR [orders-api] req=req-416c19 POST /api/orders status=502 UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-416c19)
+UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-416c19)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:13:3)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-26T08:09:16.769Z INFO  [orders-api] req=req-9d6698 POST /api/orders items=3 pin=700091
+2026-03-26T08:09:16.915Z INFO  [orders-api] req=req-9d6698 order ORD-41107 created total=3497
+2026-03-26T08:09:22.500Z INFO  [orders-api] req=req-e89af6 POST /api/orders items=3 pin=411001
+2026-03-26T08:09:22.672Z INFO  [orders-api] req=req-e89af6 order ORD-41108 created total=2998
+2026-03-26T08:09:38.114Z INFO  [orders-api] req=req-77d65d POST /api/orders items=1 pin=122002
+2026-03-26T08:09:38.238Z INFO  [orders-api] req=req-77d65d order ORD-41111 created total=3497
+2026-03-26T08:09:59.669Z INFO  [orders-api] req=req-d9ac30 POST /api/orders items=2 pin=700091
+2026-03-26T08:09:59.798Z INFO  [orders-api] req=req-d9ac30 order ORD-41115 created total=1497
+2026-03-26T08:10:04.895Z INFO  [orders-api] req=req-a51fd0 POST /api/orders items=3 pin=700091
+2026-03-26T08:10:05.297Z INFO  [orders-api] req=req-a51fd0 order ORD-41116 created total=2998
+2026-03-26T08:10:39.684Z INFO  [orders-api] req=req-eb8db2 POST /api/orders items=1 pin=110017
+2026-03-26T08:10:40.151Z INFO  [orders-api] req=req-eb8db2 order ORD-41123 created total=1497
+2026-03-26T08:10:53.533Z INFO  [orders-api] req=req-7681ad POST /api/orders items=2 pin=122002
+2026-03-26T08:10:54.129Z INFO  [orders-api] req=req-7681ad order ORD-41126 created total=1497
+2026-03-26T08:11:00.287Z INFO  [orders-api] req=req-028b8b POST /api/orders items=2 pin=560034
+2026-03-26T08:11:00.723Z INFO  [orders-api] req=req-028b8b order ORD-41127 created total=499
+2026-03-26T08:11:26.715Z INFO  [orders-api] req=req-130655 POST /api/orders items=3 pin=122002
+2026-03-26T08:11:27.338Z INFO  [orders-api] req=req-130655 order ORD-41133 created total=2499
+2026-03-26T08:11:33.373Z INFO  [orders-api] req=req-d2c92b POST /api/orders items=2 pin=110017
+2026-03-26T08:11:33.974Z INFO  [orders-api] req=req-d2c92b order ORD-41135 created total=1497
+2026-03-26T08:11:53.898Z INFO  [orders-api] req=req-a85c59 POST /api/orders items=2 pin=110017
+2026-03-26T08:11:54.345Z INFO  [orders-api] req=req-a85c59 order ORD-41139 created total=3497
+2026-03-26T08:12:19.912Z INFO  [orders-api] req=req-6316f5 POST /api/orders items=2 pin=411001
+2026-03-26T08:12:20.224Z INFO  [orders-api] req=req-6316f5 order ORD-41144 created total=499
+2026-03-26T08:12:33.490Z INFO  [orders-api] req=req-c8ce58 POST /api/orders items=2 pin=400076
+2026-03-26T08:12:33.973Z INFO  [orders-api] req=req-c8ce58 order ORD-41147 created total=499
+2026-03-26T08:12:38.644Z INFO  [orders-api] req=req-f616a4 POST /api/orders items=2 pin=110017
+2026-03-26T08:12:41.686Z ERROR [orders-api] req=req-f616a4 POST /api/orders status=502 UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-f616a4)
+UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-f616a4)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:13:3)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-26T08:13:03.020Z INFO  [orders-api] req=req-54ca17 POST /api/orders items=2 pin=700091
+2026-03-26T08:13:03.473Z INFO  [orders-api] req=req-54ca17 order ORD-41152 created total=1497
+2026-03-26T08:13:34.166Z INFO  [orders-api] req=req-ffba5d POST /api/orders items=2 pin=110017
+2026-03-26T08:13:34.515Z INFO  [orders-api] req=req-ffba5d order ORD-41159 created total=2499
+2026-03-26T08:13:41.023Z INFO  [orders-api] req=req-e1d135 POST /api/orders items=1 pin=122002
+2026-03-26T08:13:41.516Z INFO  [orders-api] req=req-e1d135 order ORD-41160 created total=3497
+2026-03-26T08:13:44.293Z INFO  [orders-api] req=req-db68c7 POST /api/orders items=2 pin=400076
+2026-03-26T08:13:44.662Z INFO  [orders-api] req=req-db68c7 order ORD-41161 created total=499
+2026-03-26T08:13:51.891Z INFO  [orders-api] req=req-491dab POST /api/orders items=2 pin=600042
+2026-03-26T08:13:52.517Z INFO  [orders-api] req=req-491dab order ORD-41163 created total=1497
+2026-03-26T08:13:58.244Z INFO  [orders-api] req=req-813f9f POST /api/orders items=2 pin=700091
+2026-03-26T08:13:58.664Z INFO  [orders-api] req=req-813f9f order ORD-41164 created total=2998
+2026-03-26T08:14:26.977Z INFO  [orders-api] req=req-0b0e2b POST /api/orders items=2 pin=560034
+2026-03-26T08:14:27.419Z INFO  [orders-api] req=req-0b0e2b order ORD-41170 created total=3497
+2026-03-26T08:14:37.167Z INFO  [orders-api] req=req-e64017 POST /api/orders items=2 pin=560034
+2026-03-26T08:14:37.713Z INFO  [orders-api] req=req-e64017 order ORD-41172 created total=1497
+2026-03-26T08:14:46.300Z INFO  [orders-api] req=req-89986b POST /api/orders items=2 pin=700091
+2026-03-26T08:14:46.630Z INFO  [orders-api] req=req-89986b order ORD-41174 created total=998
+2026-03-26T08:14:55.764Z INFO  [orders-api] req=req-a114d9 POST /api/orders items=3 pin=400076
+2026-03-26T08:14:56.146Z INFO  [orders-api] req=req-a114d9 order ORD-41176 created total=3497
+2026-03-26T08:15:20.492Z INFO  [orders-api] req=req-3883f4 POST /api/orders items=2 pin=560034
+2026-03-26T08:15:21.027Z INFO  [orders-api] req=req-3883f4 order ORD-41182 created total=2998
+2026-03-26T08:15:35.634Z INFO  [orders-api] req=req-a3c0ea POST /api/orders items=1 pin=411001
+2026-03-26T08:15:36.225Z INFO  [orders-api] req=req-a3c0ea order ORD-41185 created total=499
+2026-03-26T08:15:49.795Z INFO  [orders-api] req=req-e97e7d POST /api/orders items=3 pin=560034
+2026-03-26T08:15:50.201Z INFO  [orders-api] req=req-e97e7d order ORD-41188 created total=2499
+2026-03-26T08:15:52.769Z INFO  [orders-api] req=req-4d5381 POST /api/orders items=2 pin=122002
+2026-03-26T08:15:53.176Z INFO  [orders-api] req=req-4d5381 order ORD-41189 created total=499
+2026-03-26T08:16:07.595Z INFO  [orders-api] req=req-ac89a2 POST /api/orders items=2 pin=411001
+2026-03-26T08:16:08.107Z INFO  [orders-api] req=req-ac89a2 order ORD-41192 created total=998
+2026-03-26T08:16:11.342Z INFO  [orders-api] req=req-dc2250 POST /api/orders items=3 pin=411001
+2026-03-26T08:16:11.898Z INFO  [orders-api] req=req-dc2250 order ORD-41193 created total=1497
+2026-03-26T08:16:15.261Z INFO  [orders-api] req=req-84a583 POST /api/orders items=3 pin=110017
+2026-03-26T08:16:15.803Z INFO  [orders-api] req=req-84a583 order ORD-41194 created total=1497
+2026-03-26T08:16:28.909Z INFO  [orders-api] req=req-93217e POST /api/orders items=2 pin=500081
+2026-03-26T08:16:29.415Z INFO  [orders-api] req=req-93217e order ORD-41196 created total=1497
+2026-03-26T08:16:50.747Z INFO  [orders-api] req=req-90e108 POST /api/orders items=2 pin=600042
+2026-03-26T08:16:51.206Z INFO  [orders-api] req=req-90e108 order ORD-41199 created total=3497
+2026-03-26T08:16:57.904Z INFO  [orders-api] req=req-516c7b POST /api/orders items=3 pin=110017
+2026-03-26T08:16:58.417Z INFO  [orders-api] req=req-516c7b order ORD-41201 created total=2998
+2026-03-26T08:17:08.711Z INFO  [orders-api] req=req-6debd7 POST /api/orders items=3 pin=400076
+2026-03-26T08:17:09.148Z INFO  [orders-api] req=req-6debd7 order ORD-41203 created total=3497
+2026-03-26T08:17:15.469Z INFO  [orders-api] req=req-1d7af2 POST /api/orders items=2 pin=411001
+2026-03-26T08:17:15.843Z INFO  [orders-api] req=req-1d7af2 order ORD-41204 created total=2998
+2026-03-26T08:17:45.025Z INFO  [orders-api] req=req-3798f7 POST /api/orders items=2 pin=122002
+2026-03-26T08:17:45.547Z INFO  [orders-api] req=req-3798f7 order ORD-41209 created total=2499
+2026-03-26T08:18:44.894Z INFO  [orders-api] req=req-ab3a2e POST /api/orders items=3 pin=600042
+2026-03-26T08:18:45.019Z INFO  [orders-api] req=req-ab3a2e order ORD-41221 created total=3497
+2026-03-26T08:18:52.804Z INFO  [orders-api] req=req-186123 POST /api/orders items=1 pin=110017
+2026-03-26T08:18:52.992Z INFO  [orders-api] req=req-186123 order ORD-41223 created total=3497
+2026-03-26T08:19:04.883Z INFO  [orders-api] req=req-ee15ba POST /api/orders items=2 pin=700091
+2026-03-26T08:19:05.060Z INFO  [orders-api] req=req-ee15ba order ORD-41225 created total=2499
+2026-03-26T08:19:59.208Z INFO  [orders-api] req=req-8f674e POST /api/orders items=1 pin=400076
+2026-03-26T08:19:59.390Z INFO  [orders-api] req=req-8f674e order ORD-41236 created total=3497
+2026-03-26T08:20:21.323Z INFO  [orders-api] req=req-0a69de POST /api/orders items=1 pin=560034
+2026-03-26T08:20:21.464Z INFO  [orders-api] req=req-0a69de order ORD-41240 created total=499
+2026-03-26T08:20:32.051Z INFO  [orders-api] req=req-28088a POST /api/orders items=2 pin=700091
+2026-03-26T08:20:32.207Z INFO  [orders-api] req=req-28088a order ORD-41242 created total=499
+2026-03-26T08:21:08.084Z INFO  [orders-api] req=req-d66b84 POST /api/orders items=1 pin=500081
+2026-03-26T08:21:08.315Z INFO  [orders-api] req=req-d66b84 order ORD-41249 created total=998
+2026-03-26T08:21:23.312Z INFO  [orders-api] req=req-0fe624 POST /api/orders items=2 pin=600042
+2026-03-26T08:21:23.496Z INFO  [orders-api] req=req-0fe624 order ORD-41253 created total=1497
+2026-03-26T08:21:27.227Z INFO  [orders-api] req=req-236f27 POST /api/orders items=3 pin=122002
+2026-03-26T08:21:27.482Z INFO  [orders-api] req=req-236f27 order ORD-41254 created total=1497
+2026-03-26T08:21:34.493Z INFO  [orders-api] req=req-a47f91 POST /api/orders items=3 pin=110017
+2026-03-26T08:21:34.709Z INFO  [orders-api] req=req-a47f91 order ORD-41255 created total=2499
+2026-03-26T08:21:43.753Z INFO  [orders-api] req=req-3281df POST /api/orders items=2 pin=500081
+2026-03-26T08:21:43.899Z INFO  [orders-api] req=req-3281df order ORD-41257 created total=2998
+2026-03-26T08:22:20.344Z INFO  [orders-api] req=req-3e6336 POST /api/orders items=1 pin=411001
+2026-03-26T08:22:20.582Z INFO  [orders-api] req=req-3e6336 order ORD-41263 created total=2998
+2026-03-26T08:22:25.746Z INFO  [orders-api] req=req-0bb031 POST /api/orders items=2 pin=400076
+2026-03-26T08:22:25.948Z INFO  [orders-api] req=req-0bb031 order ORD-41264 created total=1497
+2026-03-26T08:22:56.896Z INFO  [orders-api] req=req-a3c1fc POST /api/orders items=3 pin=560034
+2026-03-26T08:22:57.055Z INFO  [orders-api] req=req-a3c1fc order ORD-41270 created total=499
+2026-03-26T08:23:09.473Z INFO  [orders-api] req=req-55b0f7 POST /api/orders items=3 pin=600042
+2026-03-26T08:23:09.694Z INFO  [orders-api] req=req-55b0f7 order ORD-41273 created total=2998
+2026-03-26T08:23:19.334Z INFO  [orders-api] req=req-9adb9c POST /api/orders items=3 pin=560034
+2026-03-26T08:23:19.498Z INFO  [orders-api] req=req-9adb9c order ORD-41275 created total=2998
+2026-03-26T08:23:25.871Z INFO  [orders-api] req=req-9ba0d6 POST /api/orders items=1 pin=110017
+2026-03-26T08:23:26.109Z INFO  [orders-api] req=req-9ba0d6 order ORD-41276 created total=1497
+2026-03-26T08:23:47.327Z INFO  [orders-api] req=req-cadf18 POST /api/orders items=2 pin=122002
+2026-03-26T08:23:47.530Z INFO  [orders-api] req=req-cadf18 order ORD-41280 created total=998
+2026-03-26T08:24:04.997Z INFO  [orders-api] req=req-43be2d POST /api/orders items=3 pin=500081
+2026-03-26T08:24:05.235Z INFO  [orders-api] req=req-43be2d order ORD-41284 created total=2998
+2026-03-26T08:24:16.734Z INFO  [orders-api] req=req-201cda POST /api/orders items=2 pin=500081
+2026-03-26T08:24:16.969Z INFO  [orders-api] req=req-201cda order ORD-41287 created total=499
+2026-03-26T08:24:36.288Z INFO  [orders-api] req=req-5759c4 POST /api/orders items=2 pin=400076
+2026-03-26T08:24:36.425Z INFO  [orders-api] req=req-5759c4 order ORD-41290 created total=2499
+2026-03-26T08:24:53.890Z INFO  [orders-api] req=req-53a6b0 POST /api/orders items=2 pin=411001
+2026-03-26T08:24:54.018Z INFO  [orders-api] req=req-53a6b0 order ORD-41293 created total=998
+2026-03-26T08:25:01.329Z INFO  [orders-api] req=req-e1bfa9 POST /api/orders items=3 pin=400076
+2026-03-26T08:25:01.545Z INFO  [orders-api] req=req-e1bfa9 order ORD-41295 created total=1497
+2026-03-26T08:25:42.877Z INFO  [orders-api] req=req-274630 POST /api/orders items=3 pin=500081
+2026-03-26T08:25:43.023Z INFO  [orders-api] req=req-274630 order ORD-41303 created total=1497
+2026-03-26T08:25:59.710Z INFO  [orders-api] req=req-1472b7 POST /api/orders items=3 pin=411001
+2026-03-26T08:25:59.955Z INFO  [orders-api] req=req-1472b7 order ORD-41306 created total=3497
+2026-03-26T08:26:32.826Z INFO  [orders-api] req=req-2ba213 POST /api/orders items=3 pin=400076
+2026-03-26T08:26:32.979Z INFO  [orders-api] req=req-2ba213 order ORD-41312 created total=499
+2026-03-26T08:26:39.824Z INFO  [orders-api] req=req-e4d978 POST /api/orders items=2 pin=560034
+2026-03-26T08:26:40.011Z INFO  [orders-api] req=req-e4d978 order ORD-41313 created total=1497
+2026-03-26T08:27:18.557Z INFO  [orders-api] req=req-35a72f POST /api/orders items=3 pin=110017
+2026-03-26T08:27:18.711Z INFO  [orders-api] req=req-35a72f order ORD-41320 created total=1497
+2026-03-26T08:27:24.522Z INFO  [orders-api] req=req-44338b POST /api/orders items=2 pin=700091
+2026-03-26T08:27:24.698Z INFO  [orders-api] req=req-44338b order ORD-41321 created total=499
+2026-03-26T08:27:35.962Z INFO  [orders-api] req=req-34d454 POST /api/orders items=2 pin=700091
+2026-03-26T08:27:36.147Z INFO  [orders-api] req=req-34d454 order ORD-41324 created total=2499
+2026-03-26T08:27:46.608Z INFO  [orders-api] req=req-2d6bfa POST /api/orders items=1 pin=500081
+2026-03-26T08:27:46.856Z INFO  [orders-api] req=req-2d6bfa order ORD-41326 created total=1497
+2026-03-26T08:27:57.683Z INFO  [orders-api] req=req-9f0402 POST /api/orders items=2 pin=400076
+2026-03-26T08:27:57.941Z INFO  [orders-api] req=req-9f0402 order ORD-41328 created total=499
+2026-03-26T08:28:03.687Z INFO  [orders-api] req=req-6cab19 POST /api/orders items=1 pin=600042
+2026-03-26T08:28:03.934Z INFO  [orders-api] req=req-6cab19 order ORD-41329 created total=499
+2026-03-26T08:28:32.897Z INFO  [orders-api] req=req-3b7993 POST /api/orders items=2 pin=560034
+2026-03-26T08:28:33.106Z INFO  [orders-api] req=req-3b7993 order ORD-41335 created total=2499
+2026-03-26T08:28:39.240Z INFO  [orders-api] req=req-32a90c POST /api/orders items=2 pin=122002
+2026-03-26T08:28:39.414Z INFO  [orders-api] req=req-32a90c order ORD-41336 created total=2998
+2026-03-26T08:28:51.229Z INFO  [orders-api] req=req-cc40f5 POST /api/orders items=1 pin=400076
+2026-03-26T08:28:51.436Z INFO  [orders-api] req=req-cc40f5 order ORD-41338 created total=2998
+2026-03-26T08:29:05.136Z INFO  [orders-api] req=req-ea046f POST /api/orders items=1 pin=411001
+2026-03-26T08:29:05.302Z INFO  [orders-api] req=req-ea046f order ORD-41341 created total=1497
+2026-03-26T08:29:14.658Z INFO  [orders-api] req=req-6115b6 POST /api/orders items=2 pin=500081
+2026-03-26T08:29:14.790Z INFO  [orders-api] req=req-6115b6 order ORD-41344 created total=3497
+2026-03-26T08:29:19.919Z INFO  [orders-api] req=req-e79137 POST /api/orders items=2 pin=110017
+2026-03-26T08:29:20.067Z INFO  [orders-api] req=req-e79137 order ORD-41345 created total=499
+2026-03-26T08:29:31.061Z INFO  [orders-api] req=req-e1f12f POST /api/orders items=2 pin=110017
+2026-03-26T08:29:31.252Z INFO  [orders-api] req=req-e1f12f order ORD-41348 created total=499
+2026-03-26T08:30:03.934Z INFO  [orders-api] req=req-b89ef1 POST /api/orders items=2 pin=110017
+2026-03-26T08:30:04.060Z INFO  [orders-api] req=req-b89ef1 order ORD-41355 created total=2998
+2026-03-26T08:30:09.103Z INFO  [orders-api] req=req-b46e91 POST /api/orders items=3 pin=110017
+2026-03-26T08:30:09.358Z INFO  [orders-api] req=req-b46e91 order ORD-41356 created total=3497
+2026-03-26T08:30:27.027Z INFO  [orders-api] req=req-7cf03e POST /api/orders items=2 pin=122002
+2026-03-26T08:30:27.255Z INFO  [orders-api] req=req-7cf03e order ORD-41359 created total=2998
+2026-03-26T08:30:37.428Z INFO  [orders-api] req=req-a1e6b3 POST /api/orders items=3 pin=122002
+2026-03-26T08:30:37.607Z INFO  [orders-api] req=req-a1e6b3 order ORD-41361 created total=3497
+2026-03-26T08:31:01.400Z INFO  [orders-api] req=req-8beac6 POST /api/orders items=2 pin=122002
+2026-03-26T08:31:01.640Z INFO  [orders-api] req=req-8beac6 order ORD-41366 created total=2499
+2026-03-26T08:31:25.389Z INFO  [orders-api] req=req-89d911 POST /api/orders items=1 pin=500081
+2026-03-26T08:31:25.546Z INFO  [orders-api] req=req-89d911 order ORD-41370 created total=998
+2026-03-26T08:31:43.994Z INFO  [orders-api] req=req-7a58d6 POST /api/orders items=3 pin=560034
+2026-03-26T08:31:44.253Z INFO  [orders-api] req=req-7a58d6 order ORD-41372 created total=1497
+2026-03-26T08:31:46.819Z INFO  [orders-api] req=req-6f6338 POST /api/orders items=2 pin=600042
+2026-03-26T08:31:46.969Z INFO  [orders-api] req=req-6f6338 order ORD-41373 created total=998
+2026-03-26T08:31:49.547Z INFO  [orders-api] req=req-95de1d POST /api/orders items=3 pin=110017
+2026-03-26T08:31:49.747Z INFO  [orders-api] req=req-95de1d order ORD-41374 created total=499
+2026-03-26T08:31:55.432Z INFO  [orders-api] req=req-568bd9 POST /api/orders items=2 pin=500081
+2026-03-26T08:31:55.671Z INFO  [orders-api] req=req-568bd9 order ORD-41375 created total=998
+2026-03-26T08:32:04.305Z INFO  [orders-api] req=req-b30b61 POST /api/orders items=1 pin=411001
+2026-03-26T08:32:04.525Z INFO  [orders-api] req=req-b30b61 order ORD-41377 created total=499
+2026-03-26T08:32:07.360Z INFO  [orders-api] req=req-12dfd6 POST /api/orders items=2 pin=500081
+2026-03-26T08:32:07.482Z INFO  [orders-api] req=req-12dfd6 order ORD-41378 created total=998
+2026-03-26T08:32:10.994Z INFO  [orders-api] req=req-3da8e0 POST /api/orders items=2 pin=600042
+2026-03-26T08:32:11.232Z INFO  [orders-api] req=req-3da8e0 order ORD-41379 created total=3497
+2026-03-26T08:32:25.134Z INFO  [orders-api] req=req-389d97 POST /api/orders items=3 pin=500081
+2026-03-26T08:32:25.279Z INFO  [orders-api] req=req-389d97 order ORD-41381 created total=499
+2026-03-26T08:32:31.416Z INFO  [orders-api] req=req-418e86 POST /api/orders items=3 pin=560034
+2026-03-26T08:32:31.609Z INFO  [orders-api] req=req-418e86 order ORD-41382 created total=2499
+2026-03-26T08:32:40.000Z INFO  [orders-api] req=- orders-api 2.5.0 starting on orders-api-2
+2026-03-26T08:32:40.170Z INFO  [orders-api] req=- promotion rules loaded (3 rules)
+2026-03-26T08:33:12.335Z INFO  [orders-api] req=req-66bb7d POST /api/orders items=3 pin=411001
+2026-03-26T08:33:12.520Z INFO  [orders-api] req=req-66bb7d order ORD-41389 created total=499
+2026-03-26T08:33:21.301Z INFO  [orders-api] req=req-2053ee POST /api/orders items=1 pin=560034
+2026-03-26T08:33:21.506Z INFO  [orders-api] req=req-2053ee order ORD-41391 created total=3497
+2026-03-26T08:33:23.888Z INFO  [orders-api] req=req-2501a8 POST /api/orders items=2 pin=110017
+2026-03-26T08:33:24.104Z INFO  [orders-api] req=req-2501a8 order ORD-41392 created total=3497
+2026-03-26T08:33:39.644Z INFO  [orders-api] req=req-f1b82d POST /api/orders items=1 pin=411001
+2026-03-26T08:33:39.882Z INFO  [orders-api] req=req-f1b82d order ORD-41394 created total=3497
+2026-03-26T08:34:01.243Z INFO  [orders-api] req=req-35272f POST /api/orders items=2 pin=411001
+2026-03-26T08:34:01.449Z INFO  [orders-api] req=req-35272f order ORD-41398 created total=2499
+2026-03-26T08:34:07.287Z INFO  [orders-api] req=req-8847db POST /api/orders items=3 pin=110017
+2026-03-26T08:34:07.501Z INFO  [orders-api] req=req-8847db order ORD-41399 created total=499
+2026-03-26T08:34:10.249Z INFO  [orders-api] req=req-557eea POST /api/orders items=3 pin=600042
+2026-03-26T08:34:10.496Z INFO  [orders-api] req=req-557eea order ORD-41400 created total=2998
+2026-03-26T08:34:14.729Z INFO  [orders-api] req=req-126b48 POST /api/orders items=2 pin=700091
+2026-03-26T08:34:14.852Z INFO  [orders-api] req=req-126b48 order ORD-41401 created total=499
+2026-03-26T08:34:36.539Z INFO  [orders-api] req=req-09b144 POST /api/orders items=3 pin=122002
+2026-03-26T08:34:36.687Z INFO  [orders-api] req=req-09b144 order ORD-41405 created total=3497
+2026-03-26T08:34:55.837Z INFO  [orders-api] req=req-8dbb5c POST /api/orders items=3 pin=400076
+2026-03-26T08:34:55.975Z INFO  [orders-api] req=req-8dbb5c order ORD-41410 created total=2499
+2026-03-26T08:35:08.240Z INFO  [orders-api] req=- promotion rules reloaded (4 rules)
+2026-03-26T08:35:22.563Z INFO  [orders-api] req=req-56b6d7 POST /api/orders items=2 pin=500081
+2026-03-26T08:35:22.819Z INFO  [orders-api] req=req-56b6d7 order ORD-41415 created total=3497
+2026-03-26T08:35:26.552Z INFO  [orders-api] req=req-15a0af POST /api/orders items=1 pin=411001
+2026-03-26T08:35:26.557Z ERROR [orders-api] req=req-15a0af POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:35:37.524Z INFO  [orders-api] req=req-825d68 POST /api/orders items=2 pin=122002
+2026-03-26T08:35:37.662Z INFO  [orders-api] req=req-825d68 order ORD-41416 created total=2998
+2026-03-26T08:35:52.202Z INFO  [orders-api] req=req-84d0ae POST /api/orders items=1 pin=600042
+2026-03-26T08:35:52.206Z ERROR [orders-api] req=req-84d0ae POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:35:58.710Z INFO  [orders-api] req=req-b83713 POST /api/orders items=1 pin=110017
+2026-03-26T08:35:58.872Z INFO  [orders-api] req=req-b83713 order ORD-41417 created total=499
+2026-03-26T08:36:14.204Z INFO  [orders-api] req=req-013122 POST /api/orders items=3 pin=600042
+2026-03-26T08:36:14.455Z INFO  [orders-api] req=req-013122 order ORD-41420 created total=499
+2026-03-26T08:36:19.202Z INFO  [orders-api] req=req-426b5d POST /api/orders items=2 pin=500081
+2026-03-26T08:36:19.206Z ERROR [orders-api] req=req-426b5d POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:36:25.148Z INFO  [orders-api] req=req-a6f064 POST /api/orders items=1 pin=122002
+2026-03-26T08:36:25.154Z ERROR [orders-api] req=req-a6f064 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:36:33.216Z INFO  [orders-api] req=req-ce1583 POST /api/orders items=2 pin=600042
+2026-03-26T08:36:33.451Z INFO  [orders-api] req=req-ce1583 order ORD-41422 created total=998
+2026-03-26T08:36:39.878Z INFO  [orders-api] req=req-b4256c POST /api/orders items=2 pin=400076
+2026-03-26T08:36:39.885Z ERROR [orders-api] req=req-b4256c POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:36:59.723Z INFO  [orders-api] req=req-4b9687 POST /api/orders items=3 pin=400076
+2026-03-26T08:36:59.726Z ERROR [orders-api] req=req-4b9687 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:37:08.171Z INFO  [orders-api] req=req-c7dfff POST /api/orders items=3 pin=400076
+2026-03-26T08:37:08.177Z ERROR [orders-api] req=req-c7dfff POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:37:24.660Z INFO  [orders-api] req=req-212fd0 POST /api/orders items=3 pin=560034
+2026-03-26T08:37:24.851Z INFO  [orders-api] req=req-212fd0 order ORD-41430 created total=2998
+2026-03-26T08:37:29.570Z INFO  [orders-api] req=req-e8ceb3 POST /api/orders items=2 pin=600042
+2026-03-26T08:37:29.577Z ERROR [orders-api] req=req-e8ceb3 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:37:33.782Z INFO  [orders-api] req=req-afae8e POST /api/orders items=2 pin=411001
+2026-03-26T08:37:33.921Z INFO  [orders-api] req=req-afae8e order ORD-41431 created total=2998
+2026-03-26T08:37:45.362Z INFO  [orders-api] req=req-e81765 POST /api/orders items=2 pin=122002
+2026-03-26T08:37:45.589Z INFO  [orders-api] req=req-e81765 order ORD-41433 created total=2499
+2026-03-26T08:37:55.272Z INFO  [orders-api] req=req-5d5f59 POST /api/orders items=2 pin=400076
+2026-03-26T08:37:55.487Z INFO  [orders-api] req=req-5d5f59 order ORD-41435 created total=998
+2026-03-26T08:38:00.942Z INFO  [orders-api] req=req-47c272 POST /api/orders items=1 pin=122002
+2026-03-26T08:38:01.124Z INFO  [orders-api] req=req-47c272 order ORD-41436 created total=1497
+2026-03-26T08:38:04.920Z INFO  [orders-api] req=req-81e77f POST /api/orders items=1 pin=400076
+2026-03-26T08:38:05.121Z INFO  [orders-api] req=req-81e77f order ORD-41437 created total=2998
+2026-03-26T08:38:15.661Z INFO  [orders-api] req=req-84cafb POST /api/orders items=3 pin=500081
+2026-03-26T08:38:15.915Z INFO  [orders-api] req=req-84cafb order ORD-41439 created total=499
+2026-03-26T08:38:34.809Z INFO  [orders-api] req=req-01ec03 POST /api/orders items=3 pin=122002
+2026-03-26T08:38:34.814Z ERROR [orders-api] req=req-01ec03 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:38:50.039Z INFO  [orders-api] req=req-6b7473 POST /api/orders items=3 pin=600042
+2026-03-26T08:38:50.045Z ERROR [orders-api] req=req-6b7473 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:39:03.983Z INFO  [orders-api] req=req-d3bf12 POST /api/orders items=3 pin=700091
+2026-03-26T08:39:04.133Z INFO  [orders-api] req=req-d3bf12 order ORD-41446 created total=2499
+2026-03-26T08:39:57.827Z INFO  [orders-api] req=req-de7079 POST /api/orders items=3 pin=110017
+2026-03-26T08:39:57.972Z INFO  [orders-api] req=req-de7079 order ORD-41455 created total=1497
+2026-03-26T08:40:02.356Z INFO  [orders-api] req=req-b25b1a POST /api/orders items=1 pin=560034
+2026-03-26T08:40:02.513Z INFO  [orders-api] req=req-b25b1a order ORD-41456 created total=2499
+2026-03-26T08:40:23.304Z INFO  [orders-api] req=req-57da76 POST /api/orders items=2 pin=110017
+2026-03-26T08:40:23.307Z ERROR [orders-api] req=req-57da76 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:40:26.350Z INFO  [orders-api] req=req-7690dd POST /api/orders items=3 pin=600042
+2026-03-26T08:40:26.572Z INFO  [orders-api] req=req-7690dd order ORD-41461 created total=998
+2026-03-26T08:40:39.806Z INFO  [orders-api] req=req-943357 POST /api/orders items=1 pin=700091
+2026-03-26T08:40:39.809Z ERROR [orders-api] req=req-943357 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:41:14.496Z INFO  [orders-api] req=req-9c6bdb POST /api/orders items=3 pin=700091
+2026-03-26T08:41:14.721Z INFO  [orders-api] req=req-9c6bdb order ORD-41467 created total=1497
+2026-03-26T08:41:17.792Z INFO  [orders-api] req=req-5db2b0 POST /api/orders items=2 pin=400076
+2026-03-26T08:41:17.801Z ERROR [orders-api] req=req-5db2b0 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:41:27.789Z INFO  [orders-api] req=req-a07162 POST /api/orders items=1 pin=110017
+2026-03-26T08:41:27.795Z ERROR [orders-api] req=req-a07162 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:41:31.739Z INFO  [orders-api] req=req-d3775f POST /api/orders items=1 pin=122002
+2026-03-26T08:41:31.892Z INFO  [orders-api] req=req-d3775f order ORD-41469 created total=499
+2026-03-26T08:42:27.299Z INFO  [orders-api] req=req-a7c0ac POST /api/orders items=1 pin=400076
+2026-03-26T08:42:27.525Z INFO  [orders-api] req=req-a7c0ac order ORD-41475 created total=3497
+2026-03-26T08:42:37.952Z INFO  [orders-api] req=req-d71121 POST /api/orders items=2 pin=600042
+2026-03-26T08:42:37.961Z ERROR [orders-api] req=req-d71121 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:42:49.545Z INFO  [orders-api] req=req-1f135b POST /api/orders items=2 pin=560034
+2026-03-26T08:42:49.554Z ERROR [orders-api] req=req-1f135b POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:42:56.990Z INFO  [orders-api] req=req-d58af9 POST /api/orders items=3 pin=411001
+2026-03-26T08:42:57.227Z INFO  [orders-api] req=req-d58af9 order ORD-41478 created total=2998
+2026-03-26T08:43:11.050Z INFO  [orders-api] req=req-29186e POST /api/orders items=2 pin=500081
+2026-03-26T08:43:11.058Z ERROR [orders-api] req=req-29186e POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:43:24.254Z INFO  [orders-api] req=req-ce6119 POST /api/orders items=1 pin=560034
+2026-03-26T08:43:24.395Z INFO  [orders-api] req=req-ce6119 order ORD-41481 created total=499
+2026-03-26T08:43:28.331Z INFO  [orders-api] req=req-06482e POST /api/orders items=3 pin=700091
+2026-03-26T08:43:28.529Z INFO  [orders-api] req=req-06482e order ORD-41482 created total=3497
+2026-03-26T08:44:03.285Z INFO  [orders-api] req=req-ffe20b POST /api/orders items=2 pin=122002
+2026-03-26T08:44:03.539Z INFO  [orders-api] req=req-ffe20b order ORD-41485 created total=2998
+2026-03-26T08:44:12.803Z INFO  [orders-api] req=req-9f1010 POST /api/orders items=1 pin=122002
+2026-03-26T08:44:12.953Z INFO  [orders-api] req=req-9f1010 order ORD-41487 created total=2499
+2026-03-26T08:44:19.211Z INFO  [orders-api] req=req-e6e4e9 POST /api/orders items=1 pin=560034
+2026-03-26T08:44:19.367Z INFO  [orders-api] req=req-e6e4e9 order ORD-41488 created total=3497
+2026-03-26T08:45:22.556Z INFO  [orders-api] req=req-aa7d54 POST /api/orders items=2 pin=400076
+2026-03-26T08:45:22.685Z INFO  [orders-api] req=req-aa7d54 order ORD-41495 created total=2499
+2026-03-26T08:45:32.760Z INFO  [orders-api] req=req-d9601a POST /api/orders items=2 pin=400076
+2026-03-26T08:45:32.929Z INFO  [orders-api] req=req-d9601a order ORD-41496 created total=499
+2026-03-26T08:45:52.665Z INFO  [orders-api] req=req-b83a4d POST /api/orders items=3 pin=600042
+2026-03-26T08:45:52.674Z ERROR [orders-api] req=req-b83a4d POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:46:15.906Z INFO  [orders-api] req=req-a53aa4 POST /api/orders items=2 pin=500081
+2026-03-26T08:46:15.910Z ERROR [orders-api] req=req-a53aa4 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:46:20.205Z INFO  [orders-api] req=req-560ff6 POST /api/orders items=1 pin=500081
+2026-03-26T08:46:20.448Z INFO  [orders-api] req=req-560ff6 order ORD-41501 created total=998
+2026-03-26T08:46:31.487Z INFO  [orders-api] req=req-9b7555 POST /api/orders items=3 pin=500081
+2026-03-26T08:46:31.663Z INFO  [orders-api] req=req-9b7555 order ORD-41503 created total=2499
+2026-03-26T08:46:52.357Z INFO  [orders-api] req=req-7812a3 POST /api/orders items=1 pin=400076
+2026-03-26T08:46:52.364Z ERROR [orders-api] req=req-7812a3 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:46:56.387Z INFO  [orders-api] req=req-38aad2 POST /api/orders items=1 pin=700091
+2026-03-26T08:46:56.621Z INFO  [orders-api] req=req-38aad2 order ORD-41506 created total=3497
+2026-03-26T08:47:01.525Z INFO  [orders-api] req=req-a87d63 POST /api/orders items=2 pin=560034
+2026-03-26T08:47:01.529Z ERROR [orders-api] req=req-a87d63 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:47:06.128Z INFO  [orders-api] req=req-7a99f1 POST /api/orders items=2 pin=500081
+2026-03-26T08:47:06.325Z INFO  [orders-api] req=req-7a99f1 order ORD-41507 created total=2499
+2026-03-26T08:47:14.242Z INFO  [orders-api] req=req-295262 POST /api/orders items=2 pin=700091
+2026-03-26T08:47:14.465Z INFO  [orders-api] req=req-295262 order ORD-41509 created total=998
+2026-03-26T08:47:26.750Z INFO  [orders-api] req=req-3f0f7a POST /api/orders items=1 pin=110017
+2026-03-26T08:47:26.969Z INFO  [orders-api] req=req-3f0f7a order ORD-41511 created total=1497
+2026-03-26T08:47:32.439Z INFO  [orders-api] req=req-01c1a8 POST /api/orders items=3 pin=110017
+2026-03-26T08:47:32.674Z INFO  [orders-api] req=req-01c1a8 order ORD-41512 created total=998
+2026-03-26T08:48:03.728Z INFO  [orders-api] req=req-11def3 POST /api/orders items=2 pin=700091
+2026-03-26T08:48:03.915Z INFO  [orders-api] req=req-11def3 order ORD-41514 created total=2998
+2026-03-26T08:48:08.022Z INFO  [orders-api] req=req-43c801 POST /api/orders items=2 pin=600042
+2026-03-26T08:48:08.155Z INFO  [orders-api] req=req-43c801 order ORD-41515 created total=998
+2026-03-26T08:48:59.956Z INFO  [orders-api] req=req-54fc41 POST /api/orders items=3 pin=122002
+2026-03-26T08:49:00.202Z INFO  [orders-api] req=req-54fc41 order ORD-41519 created total=2998
+2026-03-26T08:49:36.389Z INFO  [orders-api] req=req-f61b49 POST /api/orders items=3 pin=122002
+2026-03-26T08:49:36.396Z ERROR [orders-api] req=req-f61b49 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:49:46.974Z INFO  [orders-api] req=req-758711 POST /api/orders items=1 pin=560034
+2026-03-26T08:49:46.980Z ERROR [orders-api] req=req-758711 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:49:55.792Z INFO  [orders-api] req=req-d09987 POST /api/orders items=1 pin=411001
+2026-03-26T08:49:55.927Z INFO  [orders-api] req=req-d09987 order ORD-41525 created total=2998
+2026-03-26T08:50:00.645Z INFO  [orders-api] req=req-ee19b7 POST /api/orders items=1 pin=700091
+2026-03-26T08:50:00.649Z ERROR [orders-api] req=req-ee19b7 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:51:03.159Z INFO  [orders-api] req=req-55b44e POST /api/orders items=2 pin=110017
+2026-03-26T08:51:03.167Z ERROR [orders-api] req=req-55b44e POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:51:07.051Z INFO  [orders-api] req=req-287ced POST /api/orders items=2 pin=700091
+2026-03-26T08:51:07.206Z INFO  [orders-api] req=req-287ced order ORD-41534 created total=1497
+2026-03-26T08:51:16.137Z INFO  [orders-api] req=req-0bed7c POST /api/orders items=2 pin=600042
+2026-03-26T08:51:16.263Z INFO  [orders-api] req=req-0bed7c order ORD-41536 created total=1497
+2026-03-26T08:51:21.126Z INFO  [orders-api] req=req-1b88aa POST /api/orders items=2 pin=500081
+2026-03-26T08:51:21.271Z INFO  [orders-api] req=req-1b88aa order ORD-41537 created total=998
+2026-03-26T08:51:36.149Z INFO  [orders-api] req=req-e0b1f7 POST /api/orders items=2 pin=411001
+2026-03-26T08:51:36.375Z INFO  [orders-api] req=req-e0b1f7 order ORD-41540 created total=3497
+2026-03-26T08:51:45.657Z INFO  [orders-api] req=req-90e272 POST /api/orders items=2 pin=600042
+2026-03-26T08:51:45.783Z INFO  [orders-api] req=req-90e272 order ORD-41541 created total=2499
+2026-03-26T08:52:13.824Z INFO  [orders-api] req=req-dd31dd POST /api/orders items=1 pin=600042
+2026-03-26T08:52:13.989Z INFO  [orders-api] req=req-dd31dd order ORD-41546 created total=2998
+2026-03-26T08:52:37.939Z INFO  [orders-api] req=req-ddcbe9 POST /api/orders items=3 pin=122002
+2026-03-26T08:52:38.176Z INFO  [orders-api] req=req-ddcbe9 order ORD-41549 created total=998
+2026-03-26T08:52:55.167Z INFO  [orders-api] req=req-d2700d POST /api/orders items=1 pin=500081
+2026-03-26T08:52:55.174Z ERROR [orders-api] req=req-d2700d POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:53:13.440Z INFO  [orders-api] req=req-b745ae POST /api/orders items=2 pin=400076
+2026-03-26T08:53:13.445Z ERROR [orders-api] req=req-b745ae POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:53:26.695Z INFO  [orders-api] req=req-bdcd03 POST /api/orders items=2 pin=110017
+2026-03-26T08:53:26.939Z INFO  [orders-api] req=req-bdcd03 order ORD-41555 created total=1497
+2026-03-26T08:53:42.274Z INFO  [orders-api] req=req-078148 POST /api/orders items=2 pin=400076
+2026-03-26T08:53:42.461Z INFO  [orders-api] req=req-078148 order ORD-41557 created total=2499
+2026-03-26T08:53:58.175Z INFO  [orders-api] req=req-5928aa POST /api/orders items=1 pin=560034
+2026-03-26T08:53:58.413Z INFO  [orders-api] req=req-5928aa order ORD-41558 created total=998
+2026-03-26T08:54:04.719Z INFO  [orders-api] req=req-5a9723 POST /api/orders items=2 pin=700091
+2026-03-26T08:54:04.728Z ERROR [orders-api] req=req-5a9723 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:54:35.752Z INFO  [orders-api] req=req-9127a7 POST /api/orders items=2 pin=560034
+2026-03-26T08:54:35.974Z INFO  [orders-api] req=req-9127a7 order ORD-41563 created total=998
+2026-03-26T08:54:49.799Z INFO  [orders-api] req=req-6ac0cc POST /api/orders items=1 pin=560034
+2026-03-26T08:54:50.053Z INFO  [orders-api] req=req-6ac0cc order ORD-41565 created total=2998
+2026-03-26T08:55:06.296Z INFO  [orders-api] req=req-32a2f6 POST /api/orders items=1 pin=400076
+2026-03-26T08:55:06.463Z INFO  [orders-api] req=req-32a2f6 order ORD-41568 created total=2499
+2026-03-26T08:55:14.931Z INFO  [orders-api] req=req-7c9ff4 POST /api/orders items=3 pin=400076
+2026-03-26T08:55:14.936Z ERROR [orders-api] req=req-7c9ff4 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:55:19.058Z INFO  [orders-api] req=req-ed52e7 POST /api/orders items=2 pin=110017
+2026-03-26T08:55:19.195Z INFO  [orders-api] req=req-ed52e7 order ORD-41570 created total=1497
+2026-03-26T08:55:25.750Z INFO  [orders-api] req=req-67f0a6 POST /api/orders items=2 pin=110017
+2026-03-26T08:55:25.999Z INFO  [orders-api] req=req-67f0a6 order ORD-41571 created total=2998
+2026-03-26T08:55:37.442Z INFO  [orders-api] req=req-d9e8dc POST /api/orders items=1 pin=411001
+2026-03-26T08:55:37.668Z INFO  [orders-api] req=req-d9e8dc order ORD-41573 created total=499
+2026-03-26T08:55:43.822Z INFO  [orders-api] req=req-054942 POST /api/orders items=2 pin=500081
+2026-03-26T08:55:43.830Z ERROR [orders-api] req=req-054942 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:55:56.456Z INFO  [orders-api] req=req-c0563a POST /api/orders items=1 pin=700091
+2026-03-26T08:55:56.656Z INFO  [orders-api] req=req-c0563a order ORD-41575 created total=2499
+2026-03-26T08:56:03.336Z INFO  [orders-api] req=req-da56ba POST /api/orders items=2 pin=110017
+2026-03-26T08:56:03.340Z ERROR [orders-api] req=req-da56ba POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:56:21.366Z INFO  [orders-api] req=req-8ab7e9 POST /api/orders items=2 pin=122002
+2026-03-26T08:56:21.372Z ERROR [orders-api] req=req-8ab7e9 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:56:39.765Z INFO  [orders-api] req=req-55cfe3 POST /api/orders items=3 pin=700091
+2026-03-26T08:56:39.770Z ERROR [orders-api] req=req-55cfe3 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:56:52.054Z INFO  [orders-api] req=req-359e76 POST /api/orders items=2 pin=700091
+2026-03-26T08:56:52.204Z INFO  [orders-api] req=req-359e76 order ORD-41580 created total=2499
+2026-03-26T08:57:09.453Z INFO  [orders-api] req=req-a9cf29 POST /api/orders items=1 pin=560034
+2026-03-26T08:57:09.636Z INFO  [orders-api] req=req-a9cf29 order ORD-41583 created total=3497
+2026-03-26T08:57:20.070Z INFO  [orders-api] req=req-ea3d73 POST /api/orders items=2 pin=700091
+2026-03-26T08:57:20.251Z INFO  [orders-api] req=req-ea3d73 order ORD-41585 created total=2499
+2026-03-26T08:57:36.577Z INFO  [orders-api] req=req-ac018b POST /api/orders items=1 pin=600042
+2026-03-26T08:57:36.580Z ERROR [orders-api] req=req-ac018b POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:57:43.884Z INFO  [orders-api] req=req-692107 POST /api/orders items=2 pin=560034
+2026-03-26T08:57:44.068Z INFO  [orders-api] req=req-692107 order ORD-41588 created total=998
+2026-03-26T08:57:48.413Z INFO  [orders-api] req=req-9a224f POST /api/orders items=3 pin=700091
+2026-03-26T08:57:48.601Z INFO  [orders-api] req=req-9a224f order ORD-41589 created total=998
+2026-03-26T08:57:55.676Z INFO  [orders-api] req=req-8c1d6c POST /api/orders items=3 pin=110017
+2026-03-26T08:57:55.684Z ERROR [orders-api] req=req-8c1d6c POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:57:58.589Z INFO  [orders-api] req=req-34d70b POST /api/orders items=2 pin=500081
+2026-03-26T08:57:58.828Z INFO  [orders-api] req=req-34d70b order ORD-41590 created total=3497
+2026-03-26T08:58:31.270Z INFO  [orders-api] req=req-f41ae2 POST /api/orders items=2 pin=500081
+2026-03-26T08:58:31.273Z ERROR [orders-api] req=req-f41ae2 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:58:38.433Z INFO  [orders-api] req=req-360555 POST /api/orders items=2 pin=500081
+2026-03-26T08:58:38.635Z INFO  [orders-api] req=req-360555 order ORD-41594 created total=3497
+2026-03-26T08:58:51.050Z INFO  [orders-api] req=req-d46445 POST /api/orders items=1 pin=400076
+2026-03-26T08:58:51.294Z INFO  [orders-api] req=req-d46445 order ORD-41596 created total=2998
+2026-03-26T08:58:57.934Z INFO  [orders-api] req=req-f1e8d3 POST /api/orders items=2 pin=411001
+2026-03-26T08:58:58.174Z INFO  [orders-api] req=req-f1e8d3 order ORD-41597 created total=1497
+2026-03-26T08:59:09.319Z INFO  [orders-api] req=req-990fc3 POST /api/orders items=2 pin=500081
+2026-03-26T08:59:09.323Z ERROR [orders-api] req=req-990fc3 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T08:59:19.813Z INFO  [orders-api] req=req-c12e67 POST /api/orders items=2 pin=411001
+2026-03-26T08:59:20.018Z INFO  [orders-api] req=req-c12e67 order ORD-41598 created total=998
+2026-03-26T08:59:41.882Z INFO  [orders-api] req=req-79dbe2 POST /api/orders items=2 pin=600042
+2026-03-26T08:59:42.102Z INFO  [orders-api] req=req-79dbe2 order ORD-41600 created total=998
+2026-03-26T09:00:01.330Z INFO  [orders-api] req=req-cb5ee5 POST /api/orders items=2 pin=400076
+2026-03-26T09:00:01.468Z INFO  [orders-api] req=req-cb5ee5 order ORD-41603 created total=3497
+2026-03-26T09:00:52.675Z INFO  [orders-api] req=req-70c888 POST /api/orders items=1 pin=500081
+2026-03-26T09:00:52.683Z ERROR [orders-api] req=req-70c888 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:01:09.702Z INFO  [orders-api] req=req-c9c92f POST /api/orders items=2 pin=700091
+2026-03-26T09:01:09.932Z INFO  [orders-api] req=req-c9c92f order ORD-41612 created total=998
+2026-03-26T09:01:27.390Z INFO  [orders-api] req=req-f1bfa3 POST /api/orders items=1 pin=560034
+2026-03-26T09:01:27.510Z INFO  [orders-api] req=req-f1bfa3 order ORD-41616 created total=499
+2026-03-26T09:01:34.274Z INFO  [orders-api] req=req-752931 POST /api/orders items=2 pin=400076
+2026-03-26T09:01:34.493Z INFO  [orders-api] req=req-752931 order ORD-41617 created total=499
+2026-03-26T09:02:03.873Z INFO  [orders-api] req=req-91b05e POST /api/orders items=3 pin=600042
+2026-03-26T09:02:04.081Z INFO  [orders-api] req=req-91b05e order ORD-41620 created total=3497
+2026-03-26T09:02:07.220Z INFO  [orders-api] req=req-33a54e POST /api/orders items=2 pin=110017
+2026-03-26T09:02:07.375Z INFO  [orders-api] req=req-33a54e order ORD-41621 created total=499
+2026-03-26T09:02:12.676Z INFO  [orders-api] req=req-2034b9 POST /api/orders items=2 pin=700091
+2026-03-26T09:02:12.679Z ERROR [orders-api] req=req-2034b9 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:02:24.736Z INFO  [orders-api] req=req-884aa6 POST /api/orders items=2 pin=400076
+2026-03-26T09:02:27.786Z ERROR [orders-api] req=req-884aa6 POST /api/orders status=502 UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-884aa6)
+UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-884aa6)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:13:3)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-26T09:02:33.662Z INFO  [orders-api] req=req-c8706a POST /api/orders items=3 pin=600042
+2026-03-26T09:02:33.667Z ERROR [orders-api] req=req-c8706a POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:02:48.901Z INFO  [orders-api] req=req-6bfb2d POST /api/orders items=2 pin=500081
+2026-03-26T09:02:48.904Z ERROR [orders-api] req=req-6bfb2d POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:03:22.633Z INFO  [orders-api] req=req-c116dd POST /api/orders items=2 pin=411001
+2026-03-26T09:03:22.639Z ERROR [orders-api] req=req-c116dd POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:03:25.280Z INFO  [orders-api] req=req-f78c31 POST /api/orders items=1 pin=122002
+2026-03-26T09:03:25.485Z INFO  [orders-api] req=req-f78c31 order ORD-41633 created total=3497
+2026-03-26T09:03:56.440Z INFO  [orders-api] req=req-8bb4fa POST /api/orders items=2 pin=500081
+2026-03-26T09:03:56.586Z INFO  [orders-api] req=req-8bb4fa order ORD-41638 created total=1497
+2026-03-26T09:04:55.353Z INFO  [orders-api] req=req-b6d10d POST /api/orders items=1 pin=411001
+2026-03-26T09:04:55.587Z INFO  [orders-api] req=req-b6d10d order ORD-41647 created total=3497
+2026-03-26T09:05:27.555Z INFO  [orders-api] req=req-da9bdd POST /api/orders items=2 pin=500081
+2026-03-26T09:05:27.713Z INFO  [orders-api] req=req-da9bdd order ORD-41650 created total=3497
+2026-03-26T09:05:40.605Z INFO  [orders-api] req=req-eb7c3b POST /api/orders items=2 pin=110017
+2026-03-26T09:05:40.610Z ERROR [orders-api] req=req-eb7c3b POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:05:55.481Z INFO  [orders-api] req=req-75310e POST /api/orders items=3 pin=122002
+2026-03-26T09:05:55.610Z INFO  [orders-api] req=req-75310e order ORD-41653 created total=499
+2026-03-26T09:06:22.886Z INFO  [orders-api] req=req-53cdc2 POST /api/orders items=1 pin=411001
+2026-03-26T09:06:23.145Z INFO  [orders-api] req=req-53cdc2 order ORD-41655 created total=2499
+2026-03-26T09:06:26.384Z INFO  [orders-api] req=req-25772a POST /api/orders items=2 pin=600042
+2026-03-26T09:06:26.639Z INFO  [orders-api] req=req-25772a order ORD-41656 created total=2499
+2026-03-26T09:06:29.416Z INFO  [orders-api] req=req-c42d55 POST /api/orders items=2 pin=700091
+2026-03-26T09:06:29.674Z INFO  [orders-api] req=req-c42d55 order ORD-41657 created total=1497
+2026-03-26T09:06:34.071Z INFO  [orders-api] req=req-b4b7f5 POST /api/orders items=1 pin=411001
+2026-03-26T09:06:34.269Z INFO  [orders-api] req=req-b4b7f5 order ORD-41658 created total=998
+2026-03-26T09:06:47.866Z INFO  [orders-api] req=req-fa449e POST /api/orders items=3 pin=700091
+2026-03-26T09:06:48.116Z INFO  [orders-api] req=req-fa449e order ORD-41660 created total=998
+2026-03-26T09:06:58.959Z INFO  [orders-api] req=req-e98173 POST /api/orders items=2 pin=500081
+2026-03-26T09:06:59.116Z INFO  [orders-api] req=req-e98173 order ORD-41663 created total=1497
+2026-03-26T09:07:22.718Z INFO  [orders-api] req=req-80acf0 POST /api/orders items=2 pin=500081
+2026-03-26T09:07:22.722Z ERROR [orders-api] req=req-80acf0 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:07:36.139Z INFO  [orders-api] req=req-b3e8c8 POST /api/orders items=1 pin=600042
+2026-03-26T09:07:36.364Z INFO  [orders-api] req=req-b3e8c8 order ORD-41667 created total=3497
+2026-03-26T09:07:43.336Z INFO  [orders-api] req=req-8faac4 POST /api/orders items=2 pin=600042
+2026-03-26T09:07:43.341Z ERROR [orders-api] req=req-8faac4 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:07:54.686Z INFO  [orders-api] req=req-79c1c1 POST /api/orders items=3 pin=411001
+2026-03-26T09:07:54.825Z INFO  [orders-api] req=req-79c1c1 order ORD-41669 created total=499
+2026-03-26T09:08:16.761Z INFO  [orders-api] req=req-705a8b POST /api/orders items=2 pin=400076
+2026-03-26T09:08:16.899Z INFO  [orders-api] req=req-705a8b order ORD-41672 created total=998
+2026-03-26T09:08:53.683Z INFO  [orders-api] req=req-ad5b3f POST /api/orders items=2 pin=700091
+2026-03-26T09:08:53.686Z ERROR [orders-api] req=req-ad5b3f POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:09:08.640Z INFO  [orders-api] req=req-d1c5b2 POST /api/orders items=3 pin=110017
+2026-03-26T09:09:08.852Z INFO  [orders-api] req=req-d1c5b2 order ORD-41679 created total=2499
+2026-03-26T09:09:12.717Z INFO  [orders-api] req=req-999d21 POST /api/orders items=2 pin=560034
+2026-03-26T09:09:15.741Z ERROR [orders-api] req=req-999d21 POST /api/orders status=502 UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-999d21)
+UpstreamError: payment-service responded 504 for POST /api/payments/authorize (requestId=req-999d21)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:13:3)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-26T09:09:21.285Z INFO  [orders-api] req=req-ccc0bd POST /api/orders items=3 pin=700091
+2026-03-26T09:09:21.288Z ERROR [orders-api] req=req-ccc0bd POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)
+2026-03-26T09:09:44.640Z INFO  [orders-api] req=req-58503c POST /api/orders items=3 pin=500081
+2026-03-26T09:09:44.853Z INFO  [orders-api] req=req-58503c order ORD-41684 created total=3497

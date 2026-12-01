@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: orders-config-lab
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
+orders:
+  currency: INR
+  payment:
+    mode: stub
+    timeout-ms: 5000
+    gateway-name: sandbox
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,env,beans,conditions,configprops
+  endpoint:
+    env:
+      show-values: always
+    configprops:
+      show-values: always

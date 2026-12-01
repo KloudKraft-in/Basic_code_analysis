@@ -1,0 +1,7 @@
+# order-service/src/main/java/com/retail/orders/service/DiscountService.java (v1.3.0)
+ 7    public double loyaltyDiscount(Customer customer, double subtotal) {
+ 8        int percent = customer.loyaltyTier().getDiscountPercent();
+ 9        return Math.round(subtotal * percent) / 100.0;
+10    }
+
+# order-service/.../model/Customer.java - guest customers are created with loyaltyTier = null (ORD-415)

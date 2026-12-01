@@ -1,0 +1,10 @@
+2026-03-13T15:08:40.771+05:30  INFO 1388 --- [orders-config-lab] [           main] c.r.orders.OrdersConfigLabApplication    : The following 1 profile is active: "prod"
+2026-03-13T15:08:42.540+05:30  WARN 1388 --- [orders-config-lab] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'orderController' ...: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'orderService' ...: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'httpPaymentClient' defined in class path resource [com/retail/orders/payment/PaymentClientConfig.class]: Unsatisfied dependency expressed through method 'httpPaymentClient' parameter 1: Could not resolve placeholder 'PAYMENT_BASE_URL' in value "${PAYMENT_BASE_URL}"
+2026-03-13T15:08:42.611+05:30 ERROR 1388 --- [orders-config-lab] [           main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'orderController' ...
+	...
+Caused by: java.lang.IllegalArgumentException: Could not resolve placeholder 'PAYMENT_BASE_URL' in value "${PAYMENT_BASE_URL}"
+	at org.springframework.util.PropertyPlaceholderHelper.parseStringValue(PropertyPlaceholderHelper.java:180)
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:126)
+	...

@@ -1,0 +1,95 @@
+# Windows Application log export - host PAYAPP-PRD-01 (time zone: India Standard Time, UTC+05:30)
+# Exported with: Get-WinEvent -FilterHashtable @{LogName='Application'; StartTime='2026-03-12 10:30'} |
+#   Sort-Object TimeCreated | Format-List @{n='TimeCreated';e={$_.TimeCreated.ToString('yyyy-MM-dd HH:mm:ss')}},Id,ProviderName,LevelDisplayName,Message
+
+TimeCreated      : 2026-03-12 10:45:12
+Id               : 16384
+ProviderName     : Microsoft-Windows-Security-SPP
+LevelDisplayName : Information
+Message          : Successfully scheduled Software Protection service for re-start at 2026-03-13T05:15:12Z. Reason: RulesEngine.
+
+TimeCreated      : 2026-03-12 11:01:10
+Id               : 1026
+ProviderName     : .NET Runtime
+LevelDisplayName : Error
+Message          : Application: Retail.Payments.exe
+                   CoreCLR Version: 8.0.1124.51707
+                   .NET Version: 8.0.11
+                   Description: The process was terminated due to an unhandled exception.
+                   Exception Info: Microsoft.Extensions.Options.OptionsValidationException: DataAnnotation validation failed for 'PaymentGatewayOptions' members: 'BaseUrl' with the error: 'The BaseUrl field is required.'.
+                      at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+                      at Microsoft.Extensions.Options.UnnamedOptionsManager`1.get_Value()
+                      at Microsoft.Extensions.DependencyInjection.OptionsBuilderExtensions.<>c__DisplayClass0_1`1.<ValidateOnStart>b__1()
+                      at Microsoft.Extensions.Options.StartupValidator.Validate()
+                      at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+                      at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+                      at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+                      at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+                      at Microsoft.AspNetCore.Builder.WebApplication.Run(String url)
+                      at Program.<Main>$(System.String[]) in C:\build\retail-payments\src\Retail.Payments\Program.cs:line 42
+
+TimeCreated      : 2026-03-12 11:01:10
+Id               : 1000
+ProviderName     : Application Error
+LevelDisplayName : Error
+Message          : Faulting application name: Retail.Payments.exe, version: 1.4.0.0, time stamp: 0x67a0c2d1
+                   Faulting module name: KERNELBASE.dll, version: 10.0.20348.2849, time stamp: 0x2e7d6f4b
+                   Exception code: 0xe0434352
+                   Fault offset: 0x000000000003fb4c
+                   Faulting process id: 0xf3c
+                   Faulting application start time: 0x01da9441d7a3c6e2
+                   Faulting application path: C:\apps\retail-payments\Retail.Payments.exe
+                   Faulting module path: C:\Windows\System32\KERNELBASE.dll
+
+TimeCreated      : 2026-03-12 12:20:31
+Id               : 1033
+ProviderName     : MsiInstaller
+LevelDisplayName : Information
+Message          : Windows Installer installed the product. Product Name: Microsoft Monitoring Agent. Product Version: 10.20.18069.0. Installation success or error status: 0.
+
+TimeCreated      : 2026-03-12 14:38:03
+Id               : 1026
+ProviderName     : .NET Runtime
+LevelDisplayName : Error
+Message          : Application: Retail.Payments.exe
+                   CoreCLR Version: 8.0.1124.51707
+                   .NET Version: 8.0.11
+                   Description: The process was terminated due to an unhandled exception.
+                   Exception Info: System.InvalidOperationException: Sequence contains no elements
+                      at System.Linq.ThrowHelper.ThrowNoElementsException()
+                      at System.Linq.Enumerable.Min[TSource,TResult](IEnumerable`1 source, Func`2 selector)
+                      at Retail.Payments.Workers.SettlementWorker.OnSettlementTick() in C:\build\retail-payments\src\Retail.Payments\Workers\SettlementWorker.cs:line 32
+                      at System.Threading.Tasks.Task.<>c.<ThrowAsync>b__128_1(System.Object)
+                      at System.Threading.QueueUserWorkItemCallback.Execute()
+                      at System.Threading.ThreadPoolWorkQueue.Dispatch()
+                      at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()
+
+TimeCreated      : 2026-03-12 14:38:03
+Id               : 1000
+ProviderName     : Application Error
+LevelDisplayName : Error
+Message          : Faulting application name: Retail.Payments.exe, version: 1.4.0.0, time stamp: 0x67a0c2d1
+                   Faulting module name: KERNELBASE.dll, version: 10.0.20348.2849, time stamp: 0x2e7d6f4b
+                   Exception code: 0xe0434352
+                   Fault offset: 0x000000000003fb4c
+                   Faulting process id: 0x1a2c
+                   Faulting application start time: 0x01da94429a5f0d11
+                   Faulting application path: C:\apps\retail-payments\Retail.Payments.exe
+                   Faulting module path: C:\Windows\System32\KERNELBASE.dll
+
+TimeCreated      : 2026-03-12 14:38:05
+Id               : 1001
+ProviderName     : Windows Error Reporting
+LevelDisplayName : Information
+Message          : Fault bucket , type 0
+                   Event Name: CLR20r3
+                   Response: Not available
+                   Cab Id: 0
+                   
+                   Problem signature:
+                   P1: Retail.Payments.exe
+                   P2: 1.4.0.0
+                   P4: System.Linq
+                   P7: ThrowNoElementsException
+                   P9: System.InvalidOperationException
+

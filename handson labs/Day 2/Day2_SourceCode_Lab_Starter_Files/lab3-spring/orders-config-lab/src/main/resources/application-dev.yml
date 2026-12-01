@@ -1,0 +1,3 @@
+orders:
+  payment:
+    timeout-ms: 2000

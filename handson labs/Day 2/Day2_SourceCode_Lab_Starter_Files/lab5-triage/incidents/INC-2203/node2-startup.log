@@ -1,0 +1,20 @@
+2026-03-13T08:44:51.302+05:30  INFO 2207 --- [orders-config-lab] [           main] c.r.orders.OrdersConfigLabApplication    : Starting OrdersConfigLabApplication v2.0.0 using Java 17.0.12 with PID 2207
+2026-03-13T08:44:51.306+05:30  INFO 2207 --- [orders-config-lab] [           main] c.r.orders.OrdersConfigLabApplication    : The following 1 profile is active: "prod"
+2026-03-13T08:44:53.118+05:30  WARN 2207 --- [orders-config-lab] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'orderController' defined in URL [jar:nested:/opt/orders/orders-config-lab.jar/!BOOT-INF/classes/!/com/retail/orders/web/OrderController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'orderService' defined in URL [jar:nested:/opt/orders/orders-config-lab.jar/!BOOT-INF/classes/!/com/retail/orders/service/OrderService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.retail.orders.payment.PaymentClient' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.retail.orders.service.OrderService required a bean of type 'com.retail.orders.payment.PaymentClient' that could not be found.
+
+The following candidates were found but could not be injected:
+	- Bean method 'httpPaymentClient' in 'PaymentClientConfig' not loaded because @ConditionalOnProperty (orders.payment.mode=http) found different value in property 'mode'
+	- Bean method 'stubPaymentClient' in 'PaymentClientConfig' not loaded because @ConditionalOnProperty (orders.payment.mode=stub) found different value in property 'mode'
+
+
+Action:
+
+Consider revisiting the entries above or defining a bean of type 'com.retail.orders.payment.PaymentClient' in your configuration.

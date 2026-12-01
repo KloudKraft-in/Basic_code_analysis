@@ -1,0 +1,52 @@
+2026-03-24T05:40:40.420Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-c87e43 authorizing ORD-31000 amount 1497
+2026-03-24T05:40:55.084Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-a878bf authorizing ORD-31001 amount 3497
+2026-03-24T05:41:10.258Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-807555 authorizing ORD-31002 amount 499
+2026-03-24T05:41:20.503Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-1427fb authorizing ORD-31003 amount 998
+2026-03-24T05:41:45.785Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-9ad094 authorizing ORD-31004 amount 3497
+2026-03-24T05:42:36.160Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-177081 authorizing ORD-31005 amount 2998
+2026-03-24T05:43:53.193Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-730109 authorizing ORD-31006 amount 998
+2026-03-24T05:44:30.492Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-20d08f authorizing ORD-31007 amount 998
+2026-03-24T05:45:05.701Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-cce7c5 authorizing ORD-31008 amount 3497
+2026-03-24T05:46:03.036Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-5848c4 authorizing ORD-31009 amount 3497
+2026-03-24T05:46:23.610Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-6de5ed authorizing ORD-31010 amount 499
+2026-03-24T05:46:32.356Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-828381 authorizing ORD-31011 amount 499
+2026-03-24T05:47:10.201Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-782f94 authorizing ORD-31012 amount 3497
+2026-03-24T05:47:50.557Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-01764b authorizing ORD-31013 amount 499
+2026-03-24T05:48:20.525Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-27d4c9 authorizing ORD-31014 amount 499
+2026-03-24T05:48:37.187Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-7e03a9 authorizing ORD-31015 amount 3497
+2026-03-24T05:49:57.636Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-30ac13 authorizing ORD-31016 amount 499
+2026-03-24T05:50:10.511Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-77b39f authorizing ORD-31017 amount 3497
+2026-03-24T05:50:36.125Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-7bda56 authorizing ORD-31018 amount 998
+2026-03-24T05:51:24.660Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-2449f8 authorizing ORD-31019 amount 1497
+2026-03-24T05:51:51.245Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-708809 authorizing ORD-31020 amount 2998
+2026-03-24T05:52:07.032Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-e30739 authorizing ORD-31021 amount 2499
+2026-03-24T05:52:53.719Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-441943 authorizing ORD-31022 amount 3497
+2026-03-24T05:53:58.712Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-08b0a0 authorizing ORD-31023 amount 2499
+2026-03-24T05:54:26.058Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-0314ca authorizing ORD-31024 amount 2499
+2026-03-24T05:54:41.192Z info: Retail.Payments.Services.PaymentProcessor[0]
+      req=req-580c4d authorizing ORD-31025 amount 2998

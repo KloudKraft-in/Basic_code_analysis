@@ -1,0 +1,28 @@
+Request req-5c1e9a: 5 entries in 3 file(s): edge-gateway.log, inventory-service.log, orders-api.log
+Not seen in: payment-service.log
+05:48:42.181Z  orders-api.log         INFO  [orders-api] req=req-5c1e9a POST /api/orders items=2 pin=560034
+05:48:42.377Z  inventory-service.log  ERROR 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-5c1e9a Request processing failed: POST /v1/reservations
+                                     com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+                                     	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+                                     	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+                                     	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+                                     	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+                                     	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+                                     	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+                                     	at java.base/java.lang.Thread.run(Thread.java:1583)
+                                     Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+                                     	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+                                     	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+                                     	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+                                     	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+                                     	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+                                     	... 6 more
+05:48:42.380Z  inventory-service.log  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-5c1e9a POST /v1/reservations 500 4ms
+05:48:42.407Z  orders-api.log         ERROR [orders-api] req=req-5c1e9a POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5c1e9a)
+                                     UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5c1e9a)
+                                         at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+                                         at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+                                         at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+                                         at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+                                         at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+05:48:42.411Z  edge-gateway.log       edge-gw POST /api/orders status=502 upstream=orders-api req=req-5c1e9a duration_ms=230 client=203.0.113.112

@@ -1,0 +1,7 @@
+# Customer support - first 6 contacts after 14:05 (IST)
+14:06  "Applied FESTIVE10 and got an error at payment step. Tried 3 times."
+14:07  "Checkout fails with SUMMER15. Without the coupon it worked but I lost my discount!"
+14:08  "BOGOTEE offer worked fine, thanks" (positive feedback, logged by agent)
+14:09  "Error on placing order with coupon WELCOME5, new customer"
+14:11  "Your site crashed when I used the festive code"
+14:12  "Order placed fine, no coupon - but delivery date looks wrong" (unrelated, routed to logistics)

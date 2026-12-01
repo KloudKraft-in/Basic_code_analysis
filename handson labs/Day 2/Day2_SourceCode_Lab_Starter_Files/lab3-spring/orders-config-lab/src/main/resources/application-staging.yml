@@ -1,0 +1,6 @@
+orders:
+  payment:
+    mode: rest
+    base-url: http://payment-staging.internal:5080
+    timeout-ms: 4000
+    gateway-name: bank-uat

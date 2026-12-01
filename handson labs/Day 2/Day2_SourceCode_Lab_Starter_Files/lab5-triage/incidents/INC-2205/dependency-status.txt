@@ -1,0 +1,11 @@
+# Health checks from the orders-app nodes (curl -s -o /dev/null -w '%{http_code}')
+11:01:30  payment-service:5080/health   000 (connection refused)
+11:03:30  payment-service:5080/health   000 (connection refused)
+11:05:30  payment-service:5080/health   000 (connection refused)
+11:09:30  payment-service:5080/health   200
+11:01:30  orders-db:5432 (pg_isready)  accepting connections
+
+# Payments team status page
+11:00  Release 4.2.0 started - payment-service instances restarting (planned)
+11:09  Release 4.2.0 complete - all instances healthy
+# orders-app error rate returned to 0 % at 11:09 without any change to orders-app.

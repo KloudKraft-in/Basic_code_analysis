@@ -1,0 +1,140 @@
+2026-03-24T05:40:40.331Z INFO  [orders-api] req=req-c87e43 POST /api/orders items=2 pin=400051
+2026-03-24T05:40:40.519Z INFO  [orders-api] req=req-c87e43 order ORD-31000 created total=1497
+2026-03-24T05:40:54.970Z INFO  [orders-api] req=req-a878bf POST /api/orders items=2 pin=411001
+2026-03-24T05:40:55.174Z INFO  [orders-api] req=req-a878bf order ORD-31001 created total=3497
+2026-03-24T05:41:10.154Z INFO  [orders-api] req=req-807555 POST /api/orders items=3 pin=411014
+2026-03-24T05:41:10.402Z INFO  [orders-api] req=req-807555 order ORD-31002 created total=499
+2026-03-24T05:41:20.404Z INFO  [orders-api] req=req-1427fb POST /api/orders items=2 pin=411001
+2026-03-24T05:41:20.627Z INFO  [orders-api] req=req-1427fb order ORD-31003 created total=998
+2026-03-24T05:41:45.666Z INFO  [orders-api] req=req-9ad094 POST /api/orders items=1 pin=110017
+2026-03-24T05:41:45.926Z INFO  [orders-api] req=req-9ad094 order ORD-31004 created total=3497
+2026-03-24T05:42:03.049Z INFO  [orders-api] req=req-5d82a3 POST /api/orders items=2 pin=560034
+2026-03-24T05:42:03.087Z ERROR [orders-api] req=req-5d82a3 POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5d82a3)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5d82a3)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:42:36.074Z INFO  [orders-api] req=req-177081 POST /api/orders items=1 pin=600042
+2026-03-24T05:42:36.264Z INFO  [orders-api] req=req-177081 order ORD-31005 created total=2998
+2026-03-24T05:42:57.840Z INFO  [orders-api] req=req-86c541 POST /api/orders items=3 pin=560076
+2026-03-24T05:42:57.914Z ERROR [orders-api] req=req-86c541 POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-86c541)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-86c541)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:43:31.548Z INFO  [orders-api] req=req-47a9a5 POST /api/orders items=3 pin=560076
+2026-03-24T05:43:31.607Z ERROR [orders-api] req=req-47a9a5 POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-47a9a5)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-47a9a5)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:43:53.096Z INFO  [orders-api] req=req-730109 POST /api/orders items=3 pin=400051
+2026-03-24T05:43:53.339Z INFO  [orders-api] req=req-730109 order ORD-31006 created total=998
+2026-03-24T05:44:30.374Z INFO  [orders-api] req=req-20d08f POST /api/orders items=3 pin=411014
+2026-03-24T05:44:30.605Z INFO  [orders-api] req=req-20d08f order ORD-31007 created total=998
+2026-03-24T05:45:05.596Z INFO  [orders-api] req=req-cce7c5 POST /api/orders items=1 pin=400051
+2026-03-24T05:45:05.818Z INFO  [orders-api] req=req-cce7c5 order ORD-31008 created total=3497
+2026-03-24T05:45:40.059Z INFO  [orders-api] req=req-5fd1fb POST /api/orders items=3 pin=560034
+2026-03-24T05:45:40.109Z ERROR [orders-api] req=req-5fd1fb POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5fd1fb)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5fd1fb)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:46:02.931Z INFO  [orders-api] req=req-5848c4 POST /api/orders items=1 pin=400051
+2026-03-24T05:46:03.167Z INFO  [orders-api] req=req-5848c4 order ORD-31009 created total=3497
+2026-03-24T05:46:23.519Z INFO  [orders-api] req=req-6de5ed POST /api/orders items=2 pin=411001
+2026-03-24T05:46:23.730Z INFO  [orders-api] req=req-6de5ed order ORD-31010 created total=499
+2026-03-24T05:46:32.219Z INFO  [orders-api] req=req-828381 POST /api/orders items=3 pin=122002
+2026-03-24T05:46:32.513Z INFO  [orders-api] req=req-828381 order ORD-31011 created total=499
+2026-03-24T05:46:50.038Z INFO  [orders-api] req=req-564b9a POST /api/orders items=2 pin=560034
+2026-03-24T05:46:50.093Z ERROR [orders-api] req=req-564b9a POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-564b9a)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-564b9a)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:47:10.088Z INFO  [orders-api] req=req-782f94 POST /api/orders items=2 pin=411014
+2026-03-24T05:47:10.291Z INFO  [orders-api] req=req-782f94 order ORD-31012 created total=3497
+2026-03-24T05:47:50.444Z INFO  [orders-api] req=req-01764b POST /api/orders items=1 pin=400076
+2026-03-24T05:47:50.673Z INFO  [orders-api] req=req-01764b order ORD-31013 created total=499
+2026-03-24T05:48:20.428Z INFO  [orders-api] req=req-27d4c9 POST /api/orders items=1 pin=110017
+2026-03-24T05:48:20.630Z INFO  [orders-api] req=req-27d4c9 order ORD-31014 created total=499
+2026-03-24T05:48:37.071Z INFO  [orders-api] req=req-7e03a9 POST /api/orders items=3 pin=122002
+2026-03-24T05:48:37.298Z INFO  [orders-api] req=req-7e03a9 order ORD-31015 created total=3497
+2026-03-24T05:48:42.181Z INFO  [orders-api] req=req-5c1e9a POST /api/orders items=2 pin=560034
+2026-03-24T05:48:42.407Z ERROR [orders-api] req=req-5c1e9a POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5c1e9a)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-5c1e9a)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:49:08.246Z INFO  [orders-api] req=req-e9704c POST /api/orders items=1 pin=560034
+2026-03-24T05:49:08.295Z ERROR [orders-api] req=req-e9704c POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-e9704c)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-e9704c)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:49:41.092Z INFO  [orders-api] req=req-1a0f2b POST /api/orders items=1 pin=560102
+2026-03-24T05:49:41.157Z ERROR [orders-api] req=req-1a0f2b POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-1a0f2b)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-1a0f2b)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:49:57.564Z INFO  [orders-api] req=req-30ac13 POST /api/orders items=1 pin=411001
+2026-03-24T05:49:57.730Z INFO  [orders-api] req=req-30ac13 order ORD-31016 created total=499
+2026-03-24T05:50:10.434Z INFO  [orders-api] req=req-77b39f POST /api/orders items=2 pin=411001
+2026-03-24T05:50:10.615Z INFO  [orders-api] req=req-77b39f order ORD-31017 created total=3497
+2026-03-24T05:50:36.060Z INFO  [orders-api] req=req-7bda56 POST /api/orders items=1 pin=600042
+2026-03-24T05:50:36.285Z INFO  [orders-api] req=req-7bda56 order ORD-31018 created total=998
+2026-03-24T05:50:46.846Z INFO  [orders-api] req=req-6b0379 POST /api/orders items=3 pin=560102
+2026-03-24T05:50:46.891Z ERROR [orders-api] req=req-6b0379 POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-6b0379)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-6b0379)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:51:24.579Z INFO  [orders-api] req=req-2449f8 POST /api/orders items=1 pin=411001
+2026-03-24T05:51:24.797Z INFO  [orders-api] req=req-2449f8 order ORD-31019 created total=1497
+2026-03-24T05:51:51.126Z INFO  [orders-api] req=req-708809 POST /api/orders items=3 pin=400051
+2026-03-24T05:51:51.398Z INFO  [orders-api] req=req-708809 order ORD-31020 created total=2998
+2026-03-24T05:52:06.970Z INFO  [orders-api] req=req-e30739 POST /api/orders items=1 pin=600042
+2026-03-24T05:52:07.155Z INFO  [orders-api] req=req-e30739 order ORD-31021 created total=2499
+2026-03-24T05:52:25.228Z INFO  [orders-api] req=req-c72b58 POST /api/orders items=3 pin=560034
+2026-03-24T05:52:25.298Z ERROR [orders-api] req=req-c72b58 POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-c72b58)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-c72b58)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:52:53.645Z INFO  [orders-api] req=req-441943 POST /api/orders items=1 pin=411001
+2026-03-24T05:52:53.870Z INFO  [orders-api] req=req-441943 order ORD-31022 created total=3497
+2026-03-24T05:53:21.642Z INFO  [orders-api] req=req-fe9a07 POST /api/orders items=3 pin=560076
+2026-03-24T05:53:21.714Z ERROR [orders-api] req=req-fe9a07 POST /api/orders status=502 UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-fe9a07)
+UpstreamError: inventory-service responded 500 for POST /v1/reservations (requestId=req-fe9a07)
+    at HttpClient.request (/srv/retail-platform/libs/node-common/src/httpClient.js:27:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async reserveStock (/srv/retail-platform/services/orders-api/src/services/inventoryClient.js:8:23)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:12:25)
+    at async Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:19)
+2026-03-24T05:53:58.596Z INFO  [orders-api] req=req-08b0a0 POST /api/orders items=1 pin=411001
+2026-03-24T05:53:58.832Z INFO  [orders-api] req=req-08b0a0 order ORD-31023 created total=2499
+2026-03-24T05:54:25.970Z INFO  [orders-api] req=req-0314ca POST /api/orders items=2 pin=400076
+2026-03-24T05:54:26.158Z INFO  [orders-api] req=req-0314ca order ORD-31024 created total=2499
+2026-03-24T05:54:41.063Z INFO  [orders-api] req=req-580c4d POST /api/orders items=2 pin=400051
+2026-03-24T05:54:41.288Z INFO  [orders-api] req=req-580c4d order ORD-31025 created total=2998

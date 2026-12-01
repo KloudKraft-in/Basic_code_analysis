@@ -1,0 +1,3 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "String.trim()" because "raw" is null
+	at com.retail.billing.config.TaxConfig.load(TaxConfig.java:16)
+	at com.retail.billing.BillingApplication.main(BillingApplication.java:18)

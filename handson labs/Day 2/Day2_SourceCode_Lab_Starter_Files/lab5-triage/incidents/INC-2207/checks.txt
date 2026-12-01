@@ -1,0 +1,10 @@
+$ getent hosts orders-db-prod.internal
+10.20.4.15      orders-db-prod.internal
+$ getent hosts orders-db-prd.internal
+(no output - name does not exist)
+$ pg_isready -h orders-db-prod.internal -p 5432
+orders-db-prod.internal:5432 - accepting connections
+
+# CHG-915 diff (application-prod.properties)
+-orders.db.host=orders-db-01.internal
++orders.db.host=orders-db-prd.internal

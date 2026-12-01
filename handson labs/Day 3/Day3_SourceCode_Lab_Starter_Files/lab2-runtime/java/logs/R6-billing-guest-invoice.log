@@ -1,0 +1,5 @@
+billing-service started (tax rate 0.18)
+INVOICE for Asha Rao <asha.rao@example.com> gross 1180.00
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "String.toLowerCase()" because the return value of "com.retail.billing.model.Customer.email()" is null
+	at com.retail.billing.invoice.InvoiceService.invoiceHeader(InvoiceService.java:19)
+	at com.retail.billing.BillingApplication.main(BillingApplication.java:26)

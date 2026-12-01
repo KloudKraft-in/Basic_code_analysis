@@ -1,0 +1,11 @@
+# diff node-1:/opt/orders/config/application-prod.yml node-2:/opt/orders/config/application-prod.yml
+2c2
+<     mode: http
+---
+>     mode: rest
+5c5
+<     timeout-ms: 3000
+---
+>     timeout-ms: 2500
+
+# node-2 file last modified: 2025-11-04 (hand-edited during an old incident and baked into the golden image)

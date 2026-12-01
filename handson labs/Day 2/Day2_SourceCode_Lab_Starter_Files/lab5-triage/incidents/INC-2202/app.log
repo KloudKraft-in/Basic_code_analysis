@@ -1,0 +1,10 @@
+2026-03-12T09:58:20.114+05:30  INFO 1 --- [orders-app] [main] c.retail.orders.OrdersApplication        : Starting OrdersApplication v1.3.0 using Java 21.0.5 with PID 1
+Exception in thread "main" java.lang.IllegalStateException: Invalid value for orders.payment.timeout-ms: '30s'
+	at com.retail.orders.config.OrdersConfig.load(OrdersConfig.java:18)
+	at com.retail.orders.OrdersApplication.main(OrdersApplication.java:11)
+Caused by: java.lang.NumberFormatException: For input string: "30s"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.retail.orders.config.OrdersConfig.load(OrdersConfig.java:16)
+	... 1 more

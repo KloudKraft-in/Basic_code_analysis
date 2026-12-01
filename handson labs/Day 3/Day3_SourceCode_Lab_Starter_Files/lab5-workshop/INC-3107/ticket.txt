@@ -1,0 +1,20 @@
+INCIDENT   : INC-3107
+TITLE      : Checkout failing for many customers during festive campaign
+OPENED     : 2026-03-26 14:11 IST
+PRIORITY   : P1 (revenue impact - festive campaign live since 14:05)
+SERVICE    : orders-api (3 pods: orders-api-1, -2, -3)
+REPORTED BY: Monitoring alert + customer support
+
+SYMPTOMS
+- "Something went wrong" at the final checkout step (HTTP 500) for a large share of customers.
+- Marketing launched the festive campaign (FESTIVE10, BOGOTEE coupons) at 14:05.
+- Some customers say retrying without the coupon works.
+
+CONTEXT
+- Repository: retail-platform (bundle in ../../lab3-ownership/retail-platform.bundle)
+- orders-api 2.5.0 was deployed at 14:02 IST (see deploy-events.txt).
+- Logs: logs/orders-api-1.log, -2.log, -3.log (UTC). Dashboards: metrics.txt (IST).
+
+YOUR TASK
+Find the root cause, classify it (code / configuration / environment / integration),
+identify the owning team(s), and submit a developer-ready escalation report with evidence.

@@ -1,0 +1,18 @@
+INCIDENT   : INC-3062
+TITLE      : billing-service does not start in production after maintenance window
+OPENED     : 2026-03-25 02:40 IST
+PRIORITY   : P2 (invoices queue up; customers do not receive invoice e-mails)
+SERVICE    : billing-service 2.2.0 (Java)
+REPORTED BY: Monitoring - billing-service health check DOWN since 02:31
+
+SYMPTOMS
+- billing-service exits immediately after start on both production nodes (bill-prd-01, bill-prd-02).
+- Same JAR version 2.2.0 has run in production since 2026-03-02.
+- 1,840 invoices are waiting in the queue (02:31-02:40); none were lost.
+
+RECENT CHANGES
+- 2026-03-25 02:15-02:30 IST  CHG-1204 (release-ops): "rename billing keys to the new property standard"
+  applied to config/billing-prod.properties on both nodes, followed by a restart.
+
+SOURCE
+- billing-service source: ~/src-day3/lab2-runtime/java (package com.retail.billing)

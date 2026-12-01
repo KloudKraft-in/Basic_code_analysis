@@ -1,0 +1,27 @@
+2026-03-12T12:05:58.774+05:30 ERROR 1 --- [orders-app] [http-nio-8080-exec-5] c.r.platform.web.HttpServer          : Request processing failed: GET /api/reports/stores
+
+com.retail.platform.web.RequestFailedException: Request processing failed: GET /api/reports/stores
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:27)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:18)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.ArithmeticException: / by zero
+	at com.retail.orders.report.ReportService.lambda$averageOrderValues$0(ReportService.java:11)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:575)
+	at java.base/java.util.stream.AbstractPipeline.evaluateToArrayNode(AbstractPipeline.java:260)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:616)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:622)
+	at java.base/java.util.stream.ReferencePipeline.toList(ReferencePipeline.java:627)
+	at com.retail.orders.report.ReportService.averageOrderValues(ReportService.java:12)
+	at com.retail.orders.web.OrderController.storeReport(OrderController.java:25)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more

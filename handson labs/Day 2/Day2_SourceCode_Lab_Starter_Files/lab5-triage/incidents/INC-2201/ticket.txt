@@ -1,0 +1,18 @@
+INCIDENT   : INC-2201
+TITLE      : Guest checkout returns HTTP 500
+OPENED     : 2026-03-12 10:16 IST
+PRIORITY   : P2
+SERVICE    : orders-app v1.3.0
+REPORTED BY: Customer support (14 complaints)
+
+SYMPTOMS
+- Customers who check out as GUEST get 'Something went wrong' (HTTP 500).
+- Logged-in customers can order normally.
+
+SCOPE (what is / is not affected)
+- Affected: POST /api/orders for guest customers only, on all 3 nodes.
+- Not affected: logged-in checkout, store reports, payment-service, orders database.
+
+RECENT CHANGES (from the change calendar)
+- 2026-03-12 09:40  orders-app v1.3.0 deployed (feature ORD-415: guest checkout).
+- No configuration changes this week.

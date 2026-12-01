@@ -1,0 +1,8 @@
+# Host orders-db-01 (PostgreSQL 15)
+11:28  disk /var/lib/postgresql  96 %
+11:36  disk /var/lib/postgresql 100 %   ALERT  filesystem full
+11:37  postgresql.service  failed  "could not write to file \"pg_wal/xlogtemp.1902\": No space left on device"
+11:37  port 5432  closed
+11:40  inventory-service  ERROR  Connection to orders-db-01:5432 refused
+11:40  orders-app         ERROR  Unable to acquire JDBC connection from pool 'orders-db'
+12:05  DBA freed 40 GB (old archive-export files removed), postgresql.service started, port 5432 open

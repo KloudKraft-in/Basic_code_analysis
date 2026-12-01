@@ -1,0 +1,5 @@
+# Alert history - 2026-03-26 (IST). Source: monitoring
+13:41:12  WARN   orders-api-2  CPU > 85 % for 5 min (92 %)            resolved 13:48:30 (log-shipping agent backlog; no errors recorded)
+13:58:00  INFO   payment-service  504 rate 1.1 % (threshold 5 %)       informational, normal range 0.5-1.5 %
+14:09:00  CRIT   orders-api    HTTP 5xx rate 31.0 % > 5 % for 3 min    OPEN
+14:10:30  WARN   checkout-funnel  conversion dropped 34 % vs last week   OPEN

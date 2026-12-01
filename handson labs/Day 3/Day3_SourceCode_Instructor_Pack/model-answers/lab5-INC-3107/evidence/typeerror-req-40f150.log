@@ -1,0 +1,12 @@
+2026-03-26T08:35:18.766Z ERROR [orders-api] req=req-40f150 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
+TypeError: Cannot read properties of undefined (reading 'percent')
+    at applyPromotion (/srv/retail-platform/services/orders-api/src/services/promoService.js:31:72)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/services/orderService.js:9:17)
+    at Object.createOrder (/srv/retail-platform/services/orders-api/src/controllers/orderController.js:9:38)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/retail-platform/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/srv/retail-platform/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/srv/retail-platform/node_modules/express/lib/router/layer.js:95:5)
+    at /srv/retail-platform/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/srv/retail-platform/node_modules/express/lib/router/index.js:346:12)
+    at next (/srv/retail-platform/node_modules/express/lib/router/index.js:280:10)

@@ -1,0 +1,17 @@
+INCIDENT   : INC-2209
+TITLE      : Invoices missing for orders on node-1
+OPENED     : 2026-03-14 16:30 IST
+PRIORITY   : P3
+SERVICE    : orders-app v1.4.0
+REPORTED BY: Finance team
+
+SYMPTOMS
+- Customers served by node-1 receive order confirmations without the PDF invoice.
+- Orders themselves are saved and paid normally.
+
+SCOPE (what is / is not affected)
+- Affected: node-1 only, invoice writing only.
+- Not affected: node-2, node-3, payments, database.
+
+RECENT CHANGES (from the change calendar)
+- No deployments or configuration changes since 2026-03-14 10:00 (same build on all nodes).

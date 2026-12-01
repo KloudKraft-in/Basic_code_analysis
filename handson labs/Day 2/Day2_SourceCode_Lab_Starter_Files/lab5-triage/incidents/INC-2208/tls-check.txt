@@ -1,0 +1,12 @@
+# Run from PAYAPP-PRD-01 at 05:40 IST
+$ openssl s_client -connect api.fraudshield.example:443 -servername api.fraudshield.example </dev/null 2>/dev/null | openssl x509 -noout -subject -issuer -dates
+subject=CN = api.fraudshield.example
+issuer=C = US, O = Example Trust, CN = Example Trust TLS CA R3
+notBefore=Mar 12 00:00:00 2025 GMT
+notAfter=Mar 11 23:59:59 2026 GMT
+
+$ date -u
+Thu Mar 12 00:10:22 UTC 2026
+
+# Our own certificate on the payments load balancer: notAfter=Jan 30 23:59:59 2027 GMT (valid)
+# FraudShield status page 06:20 IST: "Expired certificate on api.fraudshield.example - renewal in progress"

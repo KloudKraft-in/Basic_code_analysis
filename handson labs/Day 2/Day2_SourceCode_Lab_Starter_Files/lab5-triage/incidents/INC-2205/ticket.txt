@@ -1,0 +1,18 @@
+INCIDENT   : INC-2205
+TITLE      : Orders failing with 'payment unavailable'
+OPENED     : 2026-03-12 11:04 IST
+PRIORITY   : P2
+SERVICE    : orders-app v1.3.0
+REPORTED BY: Monitoring alert: order error rate 38 %
+
+SYMPTOMS
+- POST /api/orders fails for all customer types with HTTP 500.
+- Store reports and order history pages work.
+
+SCOPE (what is / is not affected)
+- Affected: every call path that authorizes a payment.
+- Not affected: orders database, reports, inventory.
+
+RECENT CHANGES (from the change calendar)
+- orders-app: no changes since 2026-03-12 09:40.
+- payment-service (owned by Payments team): release 4.2.0 scheduled 2026-03-12 11:00-11:10.

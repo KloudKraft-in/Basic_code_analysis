@@ -1,0 +1,5 @@
+config/prod/promotions.json: 4 rules, 3 problem(s)
+  - WELCOME5: type 'percent' needs discount.percent and discount.maxRupees (numbers); found keys: code, type, benefit
+  - SUMMER15: type 'percent' needs discount.percent and discount.maxRupees (numbers); found keys: code, type, benefit
+  - FESTIVE10: type 'percent' needs discount.percent and discount.maxRupees (numbers); found keys: code, type, benefit
+config/staging/promotions.json: 3 rules, 0 problem(s)

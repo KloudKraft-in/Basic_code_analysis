@@ -1,0 +1,12 @@
+2026-03-18T09:41:07.220Z info: Retail.Loyalty[0]
+      Environment: Staging
+2026-03-18T09:41:22.513Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+      An unhandled exception has occurred while executing the request.
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Retail.Loyalty.Services.PointsCalculator.PointsFor(Member member, Decimal amount) in C:\build\retail-loyalty\Retail.Loyalty\Services\PointsCalculator.cs:line 17
+         at Program.<>c.<<Main>$>b__0_0(String memberId, Decimal amount, MemberStore members, PointsCalculator calc) in C:\build\retail-loyalty\Retail.Loyalty\Program.cs:line 13
+         at lambda_method3(Closure, Object, HttpContext, Object)
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<HandleRequestBodyAndCompileRequestDelegateForJson>b__2(HttpContext httpContext)
+         --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)

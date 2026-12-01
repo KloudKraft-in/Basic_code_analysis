@@ -1,0 +1,22 @@
+INCIDENT   : INC-3051
+TITLE      : "Order could not be placed" for some customers
+OPENED     : 2026-03-24 11:22 IST
+PRIORITY   : P2
+SERVICE    : Checkout (edge-gw -> orders-api -> inventory-service / payment-service)
+REPORTED BY: Customer support - 11 complaints since 11:10
+
+SYMPTOMS
+- Customers see "Order could not be placed, please try again" (HTTP 502 at the edge gateway).
+- Customer example: order attempt at 11:18:42 IST, request id req-5c1e9a (from the error page).
+
+SCOPE (from support)
+- Not every customer: many orders go through normally in the same minutes.
+
+RECENT CHANGES
+- 2026-03-23 19:00 IST  platform release 2026.03.1 (tag v2026.03.1) deployed.
+
+LOGS (all from 11:10-11:25 IST)
+- logs/edge-gateway.log      edge gateway access log (IST)
+- logs/orders-api.log        orders-api, Node.js (UTC)
+- logs/inventory-service.log inventory-service, Java (IST)
+- logs/payment-service.log   payment-service, .NET (UTC)

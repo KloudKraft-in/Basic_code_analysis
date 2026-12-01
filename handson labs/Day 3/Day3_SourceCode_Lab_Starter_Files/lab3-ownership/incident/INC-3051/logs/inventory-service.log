@@ -1,0 +1,213 @@
+2026-03-24T11:10:40.390+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-c87e43 POST /v1/reservations 200 8ms reservation=RES-BOM-1-88001
+2026-03-24T11:10:55.004+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-4] c.r.platform.web.HttpServer          : req=req-a878bf POST /v1/reservations 200 13ms reservation=RES-BOM-1-88002
+2026-03-24T11:11:10.214+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-807555 POST /v1/reservations 200 13ms reservation=RES-BOM-1-88003
+2026-03-24T11:11:20.452+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-1427fb POST /v1/reservations 200 14ms reservation=RES-BOM-1-88004
+2026-03-24T11:11:45.705+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-2] c.r.platform.web.HttpServer          : req=req-9ad094 POST /v1/reservations 200 8ms reservation=RES-DEL-1-88005
+2026-03-24T11:12:03.070+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-3] c.r.platform.web.HttpServer          : req=req-5d82a3 Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:12:03.073+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-3] c.r.platform.web.HttpServer          : req=req-5d82a3 POST /v1/reservations 500 7ms
+2026-03-24T11:12:36.128+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-177081 POST /v1/reservations 200 6ms reservation=RES-MAA-1-88006
+2026-03-24T11:12:57.898+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-86c541 Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:12:57.901+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-86c541 POST /v1/reservations 500 6ms
+2026-03-24T11:13:31.590+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-4] c.r.platform.web.HttpServer          : req=req-47a9a5 Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:13:31.593+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-4] c.r.platform.web.HttpServer          : req=req-47a9a5 POST /v1/reservations 500 9ms
+2026-03-24T11:13:53.154+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-10] c.r.platform.web.HttpServer          : req=req-730109 POST /v1/reservations 200 7ms reservation=RES-BOM-1-88007
+2026-03-24T11:14:30.421+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-20d08f POST /v1/reservations 200 7ms reservation=RES-BOM-1-88008
+2026-03-24T11:15:05.649+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-cce7c5 POST /v1/reservations 200 6ms reservation=RES-BOM-1-88009
+2026-03-24T11:15:40.085+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-9] c.r.platform.web.HttpServer          : req=req-5fd1fb Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:15:40.088+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-9] c.r.platform.web.HttpServer          : req=req-5fd1fb POST /v1/reservations 500 9ms
+2026-03-24T11:16:02.958+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-5848c4 POST /v1/reservations 200 8ms reservation=RES-BOM-1-88010
+2026-03-24T11:16:23.562+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-3] c.r.platform.web.HttpServer          : req=req-6de5ed POST /v1/reservations 200 11ms reservation=RES-BOM-1-88011
+2026-03-24T11:16:32.276+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-9] c.r.platform.web.HttpServer          : req=req-828381 POST /v1/reservations 200 13ms reservation=RES-DEL-1-88012
+2026-03-24T11:16:50.068+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-564b9a Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:16:50.071+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-564b9a POST /v1/reservations 500 6ms
+2026-03-24T11:17:10.133+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-4] c.r.platform.web.HttpServer          : req=req-782f94 POST /v1/reservations 200 8ms reservation=RES-BOM-1-88013
+2026-03-24T11:17:50.483+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-9] c.r.platform.web.HttpServer          : req=req-01764b POST /v1/reservations 200 7ms reservation=RES-BOM-1-88014
+2026-03-24T11:18:20.477+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-7] c.r.platform.web.HttpServer          : req=req-27d4c9 POST /v1/reservations 200 11ms reservation=RES-DEL-1-88015
+2026-03-24T11:18:37.120+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-7e03a9 POST /v1/reservations 200 13ms reservation=RES-DEL-1-88016
+2026-03-24T11:18:42.377+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-5c1e9a Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:18:42.380+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-5c1e9a POST /v1/reservations 500 4ms
+2026-03-24T11:19:08.267+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-e9704c Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:19:08.270+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-e9704c POST /v1/reservations 500 4ms
+2026-03-24T11:19:41.142+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-1a0f2b Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:19:41.145+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-1a0f2b POST /v1/reservations 500 5ms
+2026-03-24T11:19:57.588+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-30ac13 POST /v1/reservations 200 9ms reservation=RES-BOM-1-88017
+2026-03-24T11:20:10.468+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-77b39f POST /v1/reservations 200 11ms reservation=RES-BOM-1-88018
+2026-03-24T11:20:36.093+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-7bda56 POST /v1/reservations 200 8ms reservation=RES-MAA-1-88019
+2026-03-24T11:20:46.875+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-6b0379 Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:20:46.878+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-6] c.r.platform.web.HttpServer          : req=req-6b0379 POST /v1/reservations 500 9ms
+2026-03-24T11:21:24.599+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-3] c.r.platform.web.HttpServer          : req=req-2449f8 POST /v1/reservations 200 11ms reservation=RES-BOM-1-88020
+2026-03-24T11:21:51.171+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-5] c.r.platform.web.HttpServer          : req=req-708809 POST /v1/reservations 200 12ms reservation=RES-BOM-1-88021
+2026-03-24T11:22:06.996+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-e30739 POST /v1/reservations 200 8ms reservation=RES-MAA-1-88022
+2026-03-24T11:22:25.270+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-9] c.r.platform.web.HttpServer          : req=req-c72b58 Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:22:25.273+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-9] c.r.platform.web.HttpServer          : req=req-c72b58 POST /v1/reservations 500 6ms
+2026-03-24T11:22:53.684+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-441943 POST /v1/reservations 200 13ms reservation=RES-BOM-1-88023
+2026-03-24T11:23:21.685+05:30 ERROR 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-fe9a07 Request processing failed: POST /v1/reservations
+com.retail.platform.web.RequestFailedException: Request processing failed: POST /v1/reservations
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:14)
+	at com.retail.platform.web.HttpServer.handleRequest(HttpServer.java:33)
+	at com.retail.platform.web.HttpServer.lambda$submit$1(HttpServer.java:23)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.retail.inventory.warehouse.Warehouse.code()" because "warehouse" is null
+	at com.retail.inventory.reservation.ReservationService.reserve(ReservationService.java:19)
+	at com.retail.inventory.web.ReservationController.create(ReservationController.java:16)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.retail.platform.web.Dispatcher.dispatch(Dispatcher.java:12)
+	... 6 more
+2026-03-24T11:23:21.688+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-fe9a07 POST /v1/reservations 500 7ms
+2026-03-24T11:23:58.632+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-1] c.r.platform.web.HttpServer          : req=req-08b0a0 POST /v1/reservations 200 6ms reservation=RES-BOM-1-88024
+2026-03-24T11:24:26.002+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-7] c.r.platform.web.HttpServer          : req=req-0314ca POST /v1/reservations 200 13ms reservation=RES-BOM-1-88025
+2026-03-24T11:24:41.119+05:30  INFO 1 --- [inventory-service] [http-nio-8081-exec-7] c.r.platform.web.HttpServer          : req=req-580c4d POST /v1/reservations 200 7ms reservation=RES-BOM-1-88026

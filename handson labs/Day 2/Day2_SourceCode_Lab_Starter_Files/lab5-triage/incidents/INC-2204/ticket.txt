@@ -1,0 +1,18 @@
+INCIDENT   : INC-2204
+TITLE      : New node-3 cannot start orders-config-lab
+OPENED     : 2026-03-13 15:12 IST
+PRIORITY   : P3
+SERVICE    : orders-config-lab v2.0.0
+REPORTED BY: Platform team (capacity expansion)
+
+SYMPTOMS
+- node-3 was added today; the application exits during startup.
+- node-1 and node-2 (after INC-2203 fix) run normally.
+
+SCOPE (what is / is not affected)
+- Affected: node-3 only.
+- Not affected: node-1, node-2, payment-service, database.
+
+RECENT CHANGES (from the change calendar)
+- 2026-03-13 14:55  node-3 provisioned by a new automation script (CHG-902).
+- application-prod.yml on node-3 is byte-identical to node-1 (see evidence.txt).

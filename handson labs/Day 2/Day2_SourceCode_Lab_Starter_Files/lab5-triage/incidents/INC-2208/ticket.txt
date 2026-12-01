@@ -1,0 +1,18 @@
+INCIDENT   : INC-2208
+TITLE      : All payments declined - fraud check errors
+OPENED     : 2026-03-12 05:34 IST
+PRIORITY   : P1
+SERVICE    : Retail.Payments v1.4.0 (ASP.NET Core)
+REPORTED BY: Monitoring alert: payment success rate 0 %
+
+SYMPTOMS
+- Every payment authorization fails with HTTP 500.
+- Started at 05:30 IST; no deployments overnight.
+
+SCOPE (what is / is not affected)
+- Affected: all payments, all nodes.
+- Not affected: Retail.Payments health endpoint, ledger database, settlement.
+
+RECENT CHANGES (from the change calendar)
+- No changes to Retail.Payments since 2026-03-10.
+- Fraud scoring is provided by an external partner: api.fraudshield.example.

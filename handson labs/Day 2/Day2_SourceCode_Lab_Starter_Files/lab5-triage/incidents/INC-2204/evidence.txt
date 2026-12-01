@@ -1,0 +1,15 @@
+# 1. Configuration file comparison
+$ sha256sum /opt/orders/config/application-prod.yml        (node-1 and node-3)
+node-1  91c3d7e0aa42...07bd
+node-3  91c3d7e0aa42...07bd
+
+# 2. Environment of the running service process
+node-1 $ sudo cat /proc/$(pgrep -f orders-config-lab)/environ | tr '\0' '\n' | grep PAYMENT
+PAYMENT_BASE_URL=http://payment-service.internal:5080
+node-3 $ systemctl show orders-config-lab -p Environment -p EnvironmentFiles
+Environment=SPRING_PROFILES_ACTIVE=prod
+EnvironmentFiles=
+
+# 3. systemd unit difference
+node-1 /etc/systemd/system/orders-config-lab.service contains: EnvironmentFile=/etc/orders/orders.env
+node-3 /etc/systemd/system/orders-config-lab.service: line missing; /etc/orders/orders.env does not exist

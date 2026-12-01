@@ -1,0 +1,18 @@
+INCIDENT   : INC-2203
+TITLE      : orders-app node-2 fails to start, node-1 healthy
+OPENED     : 2026-03-13 08:47 IST
+PRIORITY   : P3
+SERVICE    : orders-config-lab (Spring Boot) v2.0.0
+REPORTED BY: Platform team (node-2 replaced after hardware fault)
+
+SYMPTOMS
+- node-2 was rebuilt from the old 'golden' VM image and fails at startup.
+- node-1 runs the same JAR and has been healthy for 10 days.
+
+SCOPE (what is / is not affected)
+- Affected: node-2 only.
+- Not affected: node-1 (serving all traffic), payment-service, database.
+
+RECENT CHANGES (from the change calendar)
+- 2026-03-13 08:30  node-2 rebuilt from image 'orders-golden-2025-11' and started with profile prod.
+- JAR checksum identical on both nodes (see checksums.txt).

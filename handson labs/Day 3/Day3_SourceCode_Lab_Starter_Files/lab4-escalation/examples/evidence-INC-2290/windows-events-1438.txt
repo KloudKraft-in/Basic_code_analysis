@@ -1,0 +1,4 @@
+2026-03-12 14:38:03  Application 1026 .NET Runtime        Process terminated: System.InvalidOperationException: Sequence contains no elements
+2026-03-12 14:38:03  Application 1000 Application Error   Faulting application Retail.Payments.exe, process id 0x1a2c (6700), code 0xe0434352
+2026-03-12 14:38:04  System      7034 Service Control Mgr Retail Payments service terminated unexpectedly (2 time(s))
+2026-03-12 14:38:04  System      7031 Service Control Mgr corrective action: restart in 60000 ms

@@ -1,0 +1,17 @@
+# payment-service, STAGING test of branch config/release-1.3 (ASPNETCORE_ENVIRONMENT=Production), 2026-03-11
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://[::]:8080
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /app
+fail: Microsoft.AspNetCore.Server.Kestrel[13]
+      Connection id "0HN9S2K8L3Q7M", Request id "0HN9S2K8L3Q7M:00000001": An unhandled exception was thrown by the application.
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Retail.Payments.Services.PaymentProcessor.Authorize(PaymentRequest request) in /src/payment-service/Services/PaymentProcessor.cs:line 17
+         at Retail.Payments.Controllers.PaymentsController.Authorize(PaymentRequest request) in /src/payment-service/Controllers/PaymentsController.cs:line 21
+         at lambda_method3(Closure, Object, Object[])
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+         ... (ASP.NET Core frames trimmed for the lab)

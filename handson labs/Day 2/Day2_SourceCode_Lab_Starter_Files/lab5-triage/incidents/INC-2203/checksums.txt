@@ -1,0 +1,5 @@
+# sha256sum /opt/orders/orders-config-lab.jar /opt/orders/config/application-prod.yml
+node-1  4be0a9f2c51d...e81f  /opt/orders/orders-config-lab.jar
+node-1  91c3d7e0aa42...07bd  /opt/orders/config/application-prod.yml
+node-2  4be0a9f2c51d...e81f  /opt/orders/orders-config-lab.jar
+node-2  d5f81b64c0e9...3a12  /opt/orders/config/application-prod.yml

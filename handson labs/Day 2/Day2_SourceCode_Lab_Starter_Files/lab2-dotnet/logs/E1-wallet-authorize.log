@@ -1,0 +1,28 @@
+2026-03-12T06:12:41.077Z info: Retail.Payments.Services.PaymentProcessor[0]
+      Authorizing ORD-20929 via CARD
+2026-03-12T06:12:44.318Z info: Retail.Payments.Services.PaymentProcessor[0]
+      Authorizing ORD-20931 via UPI
+2026-03-12T06:12:44.321Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+      An unhandled exception has occurred while executing the request.
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Retail.Payments.Services.PaymentProcessor.AuthorizeAsync(PaymentRequest request, CancellationToken ct) in C:\build\retail-payments\src\Retail.Payments\Services\PaymentProcessor.cs:line 27
+         at Retail.Payments.Endpoints.PaymentEndpoints.AuthorizeAsync(PaymentRequest request, PaymentProcessor processor, CancellationToken ct) in C:\build\retail-payments\src\Retail.Payments\Endpoints\PaymentEndpoints.cs:line 17
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+         --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-03-12T06:12:47.540Z info: Retail.Payments.Services.PaymentProcessor[0]
+      Authorizing ORD-20932 via CARD
+2026-03-12T06:12:52.006Z info: Retail.Payments.Services.PaymentProcessor[0]
+      Authorizing ORD-20934 via WALLET
+2026-03-12T06:12:52.008Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+      An unhandled exception has occurred while executing the request.
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Retail.Payments.Services.PaymentProcessor.AuthorizeAsync(PaymentRequest request, CancellationToken ct) in C:\build\retail-payments\src\Retail.Payments\Services\PaymentProcessor.cs:line 27
+         at Retail.Payments.Endpoints.PaymentEndpoints.AuthorizeAsync(PaymentRequest request, PaymentProcessor processor, CancellationToken ct) in C:\build\retail-payments\src\Retail.Payments\Endpoints\PaymentEndpoints.cs:line 17
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.<>c__DisplayClass102_2.<<HandleRequestBodyAndCompileRequestDelegateForJson>b__2>d.MoveNext()
+         --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)

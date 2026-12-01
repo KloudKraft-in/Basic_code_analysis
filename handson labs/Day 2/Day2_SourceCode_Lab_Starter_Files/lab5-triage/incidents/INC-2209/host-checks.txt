@@ -1,0 +1,12 @@
+node-1 $ df -h /var/orders
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb1        50G   50G     0 100% /var/orders
+node-2 $ df -h /var/orders
+/dev/sdb1        50G   21G   29G  42% /var/orders
+
+node-1 $ sudo du -sh /var/orders/* | sort -h | tail -3
+1.2G    /var/orders/invoices
+48G     /var/orders/heapdumps
+node-1 $ ls -l /var/orders/heapdumps | head -3
+-rw------- 1 orders orders 8.1G Mar  9 02:14 java_pid1.hprof
+# 6 heap dumps from JVM restarts on 9-14 March; the cleanup cron job was not installed on node-1.

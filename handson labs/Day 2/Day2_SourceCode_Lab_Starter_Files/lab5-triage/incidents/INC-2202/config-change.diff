@@ -1,0 +1,13 @@
+commit 7d41c0a (CHG-881)
+Author: Ops Automation <ops@retailco.example>
+Date:   Thu Mar 12 09:50:12 2026 +0530
+
+    Increase payment timeout to 30 seconds
+
+--- a/orders-app/application-prod.properties
++++ b/orders-app/application-prod.properties
+@@ -3,3 +3,3 @@
+ orders.db.pool-size=50
+-orders.payment.timeout-ms=5000
++orders.payment.timeout-ms=30s
+ orders.payment.retries=2

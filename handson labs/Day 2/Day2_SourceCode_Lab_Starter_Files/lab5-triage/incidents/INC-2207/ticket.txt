@@ -1,0 +1,17 @@
+INCIDENT   : INC-2207
+TITLE      : orders-app cannot reach database after release
+OPENED     : 2026-03-14 10:07 IST
+PRIORITY   : P1
+SERVICE    : orders-app v1.4.0
+REPORTED BY: Monitoring alert: orders-app DB errors
+
+SYMPTOMS
+- Every order save fails since the 10:00 release.
+- inventory-service, which uses the same database server, is healthy.
+
+SCOPE (what is / is not affected)
+- Affected: orders-app only.
+- Not affected: inventory-service, database server, payment-service.
+
+RECENT CHANGES (from the change calendar)
+- 2026-03-14 10:00  orders-app v1.4.0 deployed together with CHG-915 'move orders DB to new DNS name'.

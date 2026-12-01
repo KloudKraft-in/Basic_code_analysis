@@ -1,0 +1,8 @@
+# Requests to POST /api/orders, 09:30-10:30 IST, all nodes (from the monitoring dashboard)
+customer_type   requests   http_5xx   error_rate
+REGISTERED      1184       0          0.0 %
+GUEST           212        212        100.0 %
+
+# Dependency health at 10:15
+payment-service   UP   p95 180 ms
+orders-db         UP   connections 18/50

@@ -1,0 +1,11 @@
+# Deployment and configuration events - 2026-03-26 (IST). Source: CD tool audit log
+13:12:40  config-release  CFG-549  config/prod/orders-api.env (no change in values, re-sync)       by rohit.das     result=OK  validation=passed
+14:00:31  pipeline        #812     orders-api v2.5.0 (tag v2026.03.2, commit 8593d5b)               by karan.mehta   tests=148 passed
+14:02:10  rollout         #812     orders-api-1 restarted with 2.5.0                                 health=green
+14:02:40  rollout         #812     orders-api-2 restarted with 2.5.0                                 health=green
+14:03:10  rollout         #812     orders-api-3 restarted with 2.5.0                                 health=green
+14:03:40  rollout         #812     complete - 3/3 pods healthy
+14:04:52  config-release  CFG-552  config/prod/promotions.json (commit eca52de)                     by megha.joshi   validation=SKIPPED (config-only release, no validator configured)
+14:05:06  config-release  CFG-552  file pushed to /etc/retail/config/promotions.json on orders-api-1..3
+14:05:08  config-release  CFG-552  complete - pods report "promotion rules reloaded"
+14:05:00  campaign        MKT-88   festive campaign banners live on web and app (FESTIVE10, BOGOTEE)

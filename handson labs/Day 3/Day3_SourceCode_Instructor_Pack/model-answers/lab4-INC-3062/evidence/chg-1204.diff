@@ -1,0 +1,9 @@
+CHG-1204 - config/billing-prod.properties (applied 2026-03-25 02:24 IST by rohit.das)
+--- billing-prod.properties (before)
++++ billing-prod.properties (after)
+@@ -1,3 +1,3 @@
+-# billing-service - production
+-billing.tax.rate=0.18
++# billing-service - production (CHG-1204: rename keys to new standard)
++billing.tax-rate=0.18
+ billing.currency=INR

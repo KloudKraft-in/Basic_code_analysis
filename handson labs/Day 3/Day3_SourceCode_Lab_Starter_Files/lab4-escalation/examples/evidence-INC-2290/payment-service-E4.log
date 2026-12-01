@@ -1,0 +1,10 @@
+2026-03-12T09:08:02.977Z info: Retail.Payments.Workers.SettlementWorker[0]
+      Settlement tick: batch B-202603120908 has 0 payments
+Unhandled exception. System.InvalidOperationException: Sequence contains no elements
+   at System.Linq.ThrowHelper.ThrowNoElementsException()
+   at System.Linq.Enumerable.Min[TSource,TResult](IEnumerable`1 source, Func`2 selector)
+   at Retail.Payments.Workers.SettlementWorker.OnSettlementTick() in C:\build\retail-payments\src\Retail.Payments\Workers\SettlementWorker.cs:line 32
+   at System.Threading.Tasks.Task.<>c.<ThrowAsync>b__128_1(Object state)
+   at System.Threading.QueueUserWorkItemCallback.Execute()
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+   at System.Threading.PortableThreadPool.WorkerThread.WorkerThreadStart()

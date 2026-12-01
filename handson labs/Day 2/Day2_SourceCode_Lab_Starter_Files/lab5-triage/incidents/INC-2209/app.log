@@ -1,0 +1,18 @@
+2026-03-14T16:22:09.441+05:30 ERROR 1 --- [orders-app] [invoice-writer-1] c.r.orders.invoice.InvoiceWriter        : Failed to write invoice INV-88213 for order ORD-12207
+
+java.io.IOException: No space left on device
+	at java.base/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)
+	at java.base/sun.nio.ch.UnixFileDispatcherImpl.write(UnixFileDispatcherImpl.java:65)
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:102)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:72)
+	at java.base/sun.nio.ch.FileChannelImpl.implWrite(FileChannelImpl.java:300)
+	at java.base/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:285)
+	at java.base/sun.nio.ch.ChannelOutputStream.writeFully(ChannelOutputStream.java:68)
+	at java.base/sun.nio.ch.ChannelOutputStream.write(ChannelOutputStream.java:105)
+	at java.base/java.nio.file.Files.write(Files.java:3487)
+	at com.retail.orders.invoice.InvoiceWriter.write(InvoiceWriter.java:31)
+	at com.retail.orders.invoice.InvoiceListener.onOrderPlaced(InvoiceListener.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

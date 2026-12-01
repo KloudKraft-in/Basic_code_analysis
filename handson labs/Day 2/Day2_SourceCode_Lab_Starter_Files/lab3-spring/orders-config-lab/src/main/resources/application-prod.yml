@@ -1,0 +1,6 @@
+orders:
+  payment:
+    mode: http
+    base-url: ${PAYMENT_BASE_URL}
+    timeout-ms: 3000
+    gateway-name: bank-live
