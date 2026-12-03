@@ -1,0 +1,6 @@
+# Healthy reference file - compare with application-prod.yml
+server:
+  port: 8443
+database:
+  host: db-staging.internal.corp
+  pool-size: 20

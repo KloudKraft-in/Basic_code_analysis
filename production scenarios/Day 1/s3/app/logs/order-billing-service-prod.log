@@ -1,0 +1,15 @@
+2026-11-12T03:30:11.402Z INFO  [main] c.r.billing.BillingApplication : Starting BillingApplication v3.4.1 with PID 2210
+2026-11-12T03:30:11.409Z INFO  [main] c.r.billing.BillingApplication : The following profiles are active: prod
+2026-11-12T03:30:11.874Z ERROR [main] o.s.boot.SpringApplication     : Application run failed
+org.springframework.boot.context.config.ConfigDataLoadException: Failed to load property source 'Config resource 'file [config/application-prod.yml]' via location 'optional:file:./config/'
+	at org.springframework.boot.context.config.StandardConfigDataLoader.load(StandardConfigDataLoader.java:54)
+Caused by: org.yaml.snakeyaml.scanner.ScannerException: while scanning a simple key
+ in 'reader', line 4, column 1:
+    	host: db-cluster.internal.corp
+    ^
+found character '\t' that cannot start any token. (Do not use \t(TAB) for indentation)
+ in 'reader', line 4, column 2:
+    	host: db-cluster.internal.corp
+     ^
+	at org.yaml.snakeyaml.scanner.ScannerImpl.fetchMoreTokens(ScannerImpl.java:350)
+2026-11-12T03:30:11.877Z WARN  [main] ConfigWatcher : application-prod.yml modified on host prod-bill-02 at 03:12 by user 'deploy-hotfix' (not via pipeline)

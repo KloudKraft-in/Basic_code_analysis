@@ -1,0 +1,7 @@
+2026-11-12T02:00:00.014Z INFO  ReportWorkerHost : Starting Enterprise Worker Service Host... (release 2.4.0, .NET 8.0.100)
+2026-11-12T02:00:00.121Z INFO  ReportWorkerHost : Validating Service Lifetimes and Dependency Injection Scopes...
+2026-11-12T02:00:00.188Z FATAL ReportWorkerHost : [FAIL] System.InvalidOperationException: Cannot consume scoped service 'IOrderRepository' from singleton 'ReportGenerationWorker'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteValidator.VisitScopeCache(ServiceCallSite scopedCallSite, CallSiteValidatorState state)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(Type serviceType, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Program.Main() in /src/WorkerApp/Program.cs:line 41
+2026-11-12T02:00:00.190Z ERROR ReportWorkerHost : Worker host exited with code 1. Nightly report batch was NOT generated.

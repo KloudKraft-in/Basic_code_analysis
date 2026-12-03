@@ -1,0 +1,21 @@
+{
+  "ticket": "PRD-INC-201",
+  "participant": "<<YOUR_NAME>>",
+  "stackTraceAnalysis": {
+    "outermostException": "<<FILL: fully-qualified class on the very first line of the trace>>",
+    "rootCauseException": "<<FILL: fully-qualified class of the exception at the end of the 'Caused by' chain>>",
+    "rootCauseMessage": "<<FILL: copy the NullPointerException message>>",
+    "exceptionChainDepth": "<<FILL: integer - how many exceptions are linked (wrapper + each Caused by)>>",
+    "firstApplicationFrame": {
+      "class": "<<FILL: fully-qualified application class (package com.ecommerce...)>>",
+      "method": "<<FILL: method name>>",
+      "file": "<<FILL: source file name>>",
+      "line": "<<FILL: integer line number>>"
+    }
+  },
+  "triggerCondition": "<<FILL: which kind of request/input triggers the crash?>>",
+  "fix": {
+    "fileChanged": "<<FILL: file you modified>>",
+    "strategy": "<<FILL: describe the defensive change in one sentence>>"
+  }
+}

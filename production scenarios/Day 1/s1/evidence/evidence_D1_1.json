@@ -1,0 +1,17 @@
+{
+  "ticket": "PRD-INC-101",
+  "participant": "<<YOUR_NAME>>",
+  "gitInvestigation": {
+    "breakingCommitHash": "<<FILL: 7+ char (or full 40 char) hash of the commit that introduced the defect>>",
+    "author": "<<FILL: author name from git blame / git show>>",
+    "authorEmail": "<<FILL: author email>>",
+    "introducedInTag": "<<FILL: first release tag that contains the defect>>",
+    "offendingFile": "OrderCalculator.py",
+    "offendingLine": "<<FILL: paste the exact line that causes the division by zero>>"
+  },
+  "rootCause": "<<FILL: why does a $10,000 order crash? One or two sentences>>",
+  "remediation": {
+    "strategy": "<<FILL: revert | fix-forward>>",
+    "reason": "<<FILL: why is this strategy appropriate in production?>>"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ticket": "PRD-INC-301",
+  "participant": "<<YOUR_NAME>>",
+  "middlewareChain": {
+    "hangingMiddleware": "<<FILL: name of the middleware where authenticated requests get stuck>>",
+    "missingCall": "<<FILL: the call that is missing>>",
+    "requestLifecycle": [
+      "<<FILL: 1st>>",
+      "<<FILL: 2nd>>",
+      "<<FILL: 3rd>>",
+      "<<FILL: 4th>>"
+    ],
+    "httpSymptomSeenByClients": "<<FILL: status code the gateway returned for authenticated requests>>"
+  },
+  "errorHandler": {
+    "arityBeforeFix": "<<FILL: integer - number of parameters it declared>>",
+    "arityRequired": "<<FILL: integer - number Express requires>>",
+    "whyArityMatters": "<<FILL: how does the framework recognise an error handler?>>"
+  },
+  "remediation": "<<FILL: what did you change in server.js?>>"
+}

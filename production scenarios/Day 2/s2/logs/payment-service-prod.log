@@ -1,0 +1,19 @@
+2026-11-12T11:02:44.310Z INFO  [main] payment.SpringBootApp : Starting SpringBootApp using Java 17.0.9 with PID 5531
+2026-11-12T11:02:44.318Z INFO  [main] payment.SpringBootApp : The following profiles are active: prod
+2026-11-12T11:02:44.902Z WARN  [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'checkoutController': Unsatisfied dependency expressed through constructor parameter 0; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'payment.PaymentGateway' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-11-12T11:02:44.931Z ERROR [main] o.s.b.d.LoggingFailureAnalysisReporter :
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in payment.CheckoutController required a bean of type 'payment.PaymentGateway' that could not be found.
+
+Action:
+
+Consider defining a bean of type 'payment.PaymentGateway' in your configuration.
+
+2026-11-12T11:02:44.935Z INFO  [main] deploy.sh : launched with: java -jar payment-service.jar --spring.profiles.active=prod
+2026-11-12T11:02:44.940Z INFO  [main] deploy.sh : previous release (dev/staging pipelines) used --spring.profiles.active=dev

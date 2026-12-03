@@ -1,0 +1,27 @@
+{
+  "ticket": "PRD-INC-303",
+  "participant": "<<YOUR_NAME>>",
+  "incident": {
+    "severity": "<<FILL: SEV-1 | SEV-2 | SEV-3>>",
+    "traceId": "<<FILL: the correlation id you traced>>",
+    "customerImpact": "<<FILL: one sentence - what did customers experience?>>"
+  },
+  "ownership": {
+    "impactedService": "<<FILL: service to escalate to>>",
+    "owningTeam": "<<FILL: team name from OWNERSHIP.md>>",
+    "ownerContact": "<<FILL: lead email from OWNERSHIP.md>>"
+  },
+  "forensics": {
+    "firstFailingService": "<<FILL: first service to log an ERROR in the trace>>",
+    "firstErrorTimestampUtc": "<<FILL: ISO timestamp of that first ERROR>>",
+    "offendingFile": "<<FILL: path of the source file under app/services/...>>",
+    "offendingClass": "<<FILL: fully-qualified class>>",
+    "offendingMethod": "<<FILL: method name>>",
+    "offendingLine": "<<FILL: integer - line number from the stack trace>>"
+  },
+  "rootCause": {
+    "category": "<<FILL: short category label>>",
+    "explanation": "<<FILL: what is wrong in the code and why it starves the pool>>"
+  },
+  "recommendedFix": "<<FILL: the concrete code change you ask the owning team to make>>"
+}

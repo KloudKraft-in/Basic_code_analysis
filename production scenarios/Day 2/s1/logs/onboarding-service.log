@@ -1,0 +1,44 @@
+2026-11-12T09:41:05.118Z INFO  [main] c.e.customer.CustomerApp : Started CustomerApp in 1.9 seconds
+2026-11-12T09:41:06.902Z INFO  [http-nio-8080-exec-1] c.e.customer.CustomerController : GET /api/customers/CUST-200/discount?amount=200 -> 200
+2026-11-12T09:41:06.977Z INFO  [http-nio-8080-exec-2] c.e.customer.CustomerController : GET /api/customers/CUST-100/discount?amount=200 -> 200
+2026-11-12T09:41:07.331Z ERROR [http-nio-8080-exec-3] o.a.c.c.C.[.[.[/].[dispatcherServlet] : Servlet.service() for servlet [dispatcherServlet] threw exception
+org.springframework.web.util.NestedServletException: Request processing failed; nested exception is java.lang.NullPointerException: Cannot invoke "com.ecommerce.customer.CustomerProfile.getTier()" because "<local4>" is null
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:18)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:11)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:7)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:33)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:26)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:8)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:8)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:31)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:26)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:8)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:8)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:31)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:26)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:8)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:8)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:31)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:26)
+	at org.springframework.boot.web.servlet.support.ErrorPageFilter.doFilterInternal(ErrorPageFilter.java:9)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:8)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:31)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:26)
+	at org.apache.catalina.core.ApplicationFilterChain.run(ApplicationFilterChain.java:22)
+	at com.ecommerce.customer.CustomerApp.main(CustomerApp.java:19)
+Caused by: java.lang.NullPointerException: Cannot invoke "com.ecommerce.customer.CustomerProfile.getTier()" because "<local4>" is null
+	at com.ecommerce.customer.CustomerProfileService.calculateDiscount(CustomerProfileService.java:19)
+	at com.ecommerce.customer.CustomerController.getDiscount(CustomerController.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:26)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:20)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeAndHandle(InvocableHandlerMethod.java:14)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:21)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:17)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handle(RequestMappingHandlerAdapter.java:13)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:18)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:14)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:16)
+	... 22 more
+2026-11-12T09:41:07.340Z WARN  [http-nio-8080-exec-3] c.e.customer.OnboardingGateway : HTTP 500 returned to partner portal for customer CUST-999

@@ -1,0 +1,15 @@
+2026-11-12T10:03:11.204Z ERROR [webhook-ingest] invoice-svc order_id=88121 TypeError: Cannot read properties of undefined (reading 'rate')
+    at calculateInvoice (/srv/invoice/invoiceCalculator.js:3:35)
+    at handleWebhook (/srv/invoice/webhook.js:48:17)
+    at Layer.handle [as handle_request] (/srv/invoice/node_modules/express/lib/router/layer.js:95:5)
+2026-11-12T10:03:12.771Z ERROR [webhook-ingest] invoice-svc order_id=88140 TypeError: Cannot read properties of undefined (reading 'rate')
+    at calculateInvoice (/srv/invoice/invoiceCalculator.js:3:35)
+    at handleWebhook (/srv/invoice/webhook.js:48:17)
+2026-11-12T10:03:15.002Z ERROR [webhook-ingest] invoice-svc order_id=88177 TypeError: Cannot read properties of undefined (reading 'zipCode')
+    at calculateInvoice (/srv/invoice/invoiceCalculator.js:4:44)
+    at handleWebhook (/srv/invoice/webhook.js:48:17)
+2026-11-12T10:03:19.390Z ERROR [webhook-ingest] invoice-svc order_id=88203 TypeError: Cannot read properties of null (reading 'amount')
+    at calculateInvoice (/srv/invoice/invoiceCalculator.js:2:36)
+    at handleWebhook (/srv/invoice/webhook.js:48:17)
+2026-11-12T10:03:20.118Z WARN  [webhook-ingest] invoice-svc 41 of 500 payloads in last minute crashed (8.2%) - partner 'ShipFast' retry storm detected
+2026-11-12T10:03:21.000Z INFO  [webhook-ingest] partner-contract: tax, customer.address and zipCode are 'optional' for domestic digital goods

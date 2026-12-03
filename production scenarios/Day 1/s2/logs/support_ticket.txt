@@ -1,0 +1,9 @@
+TICKET   : CS-88213 (escalated by Customer Support, P2)
+REPORTED : 2026-11-26 16:20 UTC
+SUMMARY  : "Gold and Platinum customers are not getting their loyalty discount on the storefront.
+            The same basket shows the discount in the web basket and the back-office report."
+EVIDENCE : GOLD customer, subtotal 200.00
+             web basket (Node.js)   -> discount 10.00
+             back-office (.NET)     -> discount 10.00
+             storefront API (Java)  -> discount 0.00   <-- wrong
+NOTE     : All three teams swear they implemented the same rule.

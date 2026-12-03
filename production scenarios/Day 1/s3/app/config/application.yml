@@ -1,0 +1,10 @@
+# Base configuration - shared by every environment
+server:
+  port: 8080
+spring:
+  application:
+    name: order-billing-service
+database:
+  host: localhost
+  port: 5432
+  pool-size: 10

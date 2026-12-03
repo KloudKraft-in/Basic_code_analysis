@@ -1,0 +1,17 @@
+2026-11-12T14:01:06.060Z [api-gateway] INFO  trace_id=4c123b1612dd272d span_id=n000 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:07.099Z [api-gateway] INFO  trace_id=71c17149d439536b span_id=n001 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:09.746Z [api-gateway] INFO  trace_id=16fdaeeb975729fa span_id=n002 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:12.070Z [api-gateway] INFO  trace_id=923d5a4fd12aabfe span_id=n003 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:13.223Z [api-gateway] INFO  trace_id=8f219e9cb0eb53f1 span_id=n004 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:16.980Z [api-gateway] INFO  trace_id=47ccf25ec84d8dbc span_id=n005 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:17.975Z [api-gateway] INFO  trace_id=4254770f58904dba span_id=n006 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:19.348Z [api-gateway] INFO  trace_id=1ecccc3fc1626e53 span_id=n007 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:21.869Z [api-gateway] INFO  trace_id=3043b026c48bbf33 span_id=n008 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:24.776Z [api-gateway] INFO  trace_id=eff9243a8f506b40 span_id=n009 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:26.028Z [api-gateway] INFO  trace_id=28b5b7a767c76fb0 span_id=n010 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:01:28.639Z [api-gateway] INFO  trace_id=f86bebb2737f6a6f span_id=n011 Incoming GET /api/catalog/items 200 12ms
+2026-11-12T14:02:11.102Z [api-gateway] INFO  trace_id=9f8c12a7e4b501d8 span_id=a101 Incoming POST /api/checkout/process
+2026-11-12T14:02:11.145Z [api-gateway] INFO  trace_id=9f8c12a7e4b501d8 span_id=a102 Forwarding to order-service:8080
+2026-11-12T14:02:41.325Z [api-gateway] ERROR trace_id=9f8c12a7e4b501d8 span_id=a103 HTTP 504 Gateway Timeout returned to client
+2026-11-12T14:02:44.010Z [api-gateway] ERROR trace_id=1c44d09be2a7733f span_id=a901 HTTP 504 Gateway Timeout returned to client
+2026-11-12T14:02:52.480Z [api-gateway] ERROR trace_id=77be0912ac5d4410 span_id=a911 HTTP 504 Gateway Timeout returned to client

@@ -1,0 +1,15 @@
+2026-11-12T14:01:05.174Z [order-service] INFO  trace_id=fb23c6f5da2cec25 span_id=n000 Order validated, cart total ok
+2026-11-12T14:01:07.257Z [order-service] INFO  trace_id=04e4fb440034d660 span_id=n001 Order validated, cart total ok
+2026-11-12T14:01:09.794Z [order-service] INFO  trace_id=97a8d41bed440e50 span_id=n002 Order validated, cart total ok
+2026-11-12T14:01:11.778Z [order-service] INFO  trace_id=54f31af3176813e0 span_id=n003 Order validated, cart total ok
+2026-11-12T14:01:13.074Z [order-service] INFO  trace_id=ea68ef786e4d3cea span_id=n004 Order validated, cart total ok
+2026-11-12T14:01:15.683Z [order-service] INFO  trace_id=d26934b484e73cf5 span_id=n005 Order validated, cart total ok
+2026-11-12T14:01:17.339Z [order-service] INFO  trace_id=5dcad6ba2b0aee0c span_id=n006 Order validated, cart total ok
+2026-11-12T14:01:20.717Z [order-service] INFO  trace_id=23732881584d8c4f span_id=n007 Order validated, cart total ok
+2026-11-12T14:01:22.011Z [order-service] INFO  trace_id=2815d2802827283e span_id=n008 Order validated, cart total ok
+2026-11-12T14:01:24.512Z [order-service] INFO  trace_id=d84173581569969e span_id=n009 Order validated, cart total ok
+2026-11-12T14:01:25.704Z [order-service] INFO  trace_id=8b081006f7e3dfc9 span_id=n010 Order validated, cart total ok
+2026-11-12T14:01:27.891Z [order-service] INFO  trace_id=7a64cb14028d512c span_id=n011 Order validated, cart total ok
+2026-11-12T14:02:11.201Z [order-service] INFO  trace_id=9f8c12a7e4b501d8 span_id=b201 Order #9842 validated. Dispatching ledger sync.
+2026-11-12T14:02:11.240Z [order-service] INFO  trace_id=9f8c12a7e4b501d8 span_id=b202 Invoking gRPC billing-ledger-service:9090
+2026-11-12T14:02:41.320Z [order-service] ERROR trace_id=9f8c12a7e4b501d8 span_id=b203 Downstream billing-ledger returned DEADLINE_EXCEEDED

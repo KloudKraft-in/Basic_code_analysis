@@ -1,0 +1,37 @@
+{
+  "ticket": "PRD-INC-203",
+  "participant": "<<YOUR_NAME>>",
+  "failureClassification": {
+    "failureType": "<<FILL: Code Defect | Configuration Drift | Environment Issue | Integration Failure>>",
+    "category": "<<FILL: e.g. Dependency Injection Scope Violation>>",
+    "evidenceSource": "<<FILL: where did you see the proof? (file names)>>",
+    "businessImpact": "<<FILL: business impact of the worker failing to launch>>"
+  },
+  "lifetimeAnalysis": {
+    "singletonService": "<<FILL: the service registered as Singleton>>",
+    "scopedDependency": "<<FILL: the Scoped service it consumes>>",
+    "ruleViolated": "<<FILL: explain the captive dependency rule in one sentence>>"
+  },
+  "introducedBy": "<<FILL: which commit / release introduced the defect and what registration line changed?>>",
+  "fix": {
+    "approach": "<<FILL: how did you resolve it? (e.g. register worker Scoped and resolve inside CreateScope())>>"
+  },
+  "decisionMatrix": {
+    "Code Defect": {
+      "verdict": "<<FILL: Confirmed | Rejected>>",
+      "reason": "<<FILL>>"
+    },
+    "Configuration Drift": {
+      "verdict": "<<FILL: Confirmed | Rejected>>",
+      "reason": "<<FILL>>"
+    },
+    "Environment Issue": {
+      "verdict": "<<FILL: Confirmed | Rejected>>",
+      "reason": "<<FILL>>"
+    },
+    "Integration Failure": {
+      "verdict": "<<FILL: Confirmed | Rejected>>",
+      "reason": "<<FILL>>"
+    }
+  }
+}

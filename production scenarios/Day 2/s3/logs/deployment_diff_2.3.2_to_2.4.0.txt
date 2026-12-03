@@ -1,0 +1,17 @@
+Release diff: ReportWorker 2.3.2 -> 2.4.0
+=========================================
+Runtime / OS
+  .NET runtime ......... 8.0.100 -> 8.0.100   (unchanged)
+  Base image ........... ubuntu-22.04-patched-2026-10 (unchanged)
+  Host / VM size ....... unchanged
+Configuration
+  appsettings.json ..... unchanged (checksum identical)
+  Environment variables  unchanged
+External integrations
+  orders-db / report SMTP relay: not contacted during startup (failure occurs before any I/O)
+Source changes
+  Program.cs ........... commit 3fa91c2 "perf: reuse one ReportGenerationWorker instance"
+                          - services.AddScoped<ReportGenerationWorker>();
+                          + services.AddSingleton<ReportGenerationWorker>();
+Impact
+  Nightly 02:00 report batch did not run on 2026-11-12. Finance dashboards show stale data.

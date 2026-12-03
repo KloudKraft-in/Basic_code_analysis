@@ -1,0 +1,19 @@
+{
+  "ticket": "PRD-INC-103",
+  "participant": "<<YOUR_NAME>>",
+  "syntaxDefect": {
+    "file": "<<FILL: which config file contains the syntax error>>",
+    "line": "<<FILL: integer line number from the stack trace>>",
+    "offendingCharacter": "<<FILL: name the illegal whitespace character>>"
+  },
+  "typeDefect": {
+    "key": "<<FILL: dotted config key with the wrong type>>",
+    "badValue": "<<FILL: the value found in the file>>",
+    "expectedType": "<<FILL: type the service expects>>"
+  },
+  "hierarchy": {
+    "winningFile": "<<FILL: which file wins when the same key exists in both?>>",
+    "effectiveDatabasePort": "<<FILL: integer - effective database.port after your fix>>",
+    "rule": "<<FILL: explain the override rule in one sentence>>"
+  }
+}

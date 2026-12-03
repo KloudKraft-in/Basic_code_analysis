@@ -1,0 +1,17 @@
+{
+  "ticket": "PRD-INC-202",
+  "participant": "<<YOUR_NAME>>",
+  "profileAnalysis": {
+    "activeProfile": "<<FILL: profile passed to the JVM at startup>>",
+    "declaredProfile": "<<FILL: profile string declared on the bean that should have loaded>>",
+    "failingBean": "<<FILL: class that was skipped because its profile did not match>>",
+    "exception": "<<FILL: simple name of the root exception>>",
+    "missingType": "<<FILL: fully-qualified type that could not be found>>"
+  },
+  "whyDevWorked": "<<FILL: why did the same code boot fine in dev?>>",
+  "rootCauseCategory": "<<FILL: Code Defect | Configuration Drift | Environment Issue | Integration Failure>>",
+  "fix": {
+    "fileChanged": "<<FILL: file you modified>>",
+    "newProfileValue": "<<FILL: the profile value after your fix>>"
+  }
+}

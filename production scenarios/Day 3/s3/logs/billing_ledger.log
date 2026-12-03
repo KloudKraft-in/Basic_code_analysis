@@ -1,0 +1,22 @@
+2026-11-12T14:01:06.223Z [billing-ledger] INFO  trace_id=791e558e08baa719 span_id=n000 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:08.403Z [billing-ledger] INFO  trace_id=50ac2f86702824c1 span_id=n001 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:09.087Z [billing-ledger] INFO  trace_id=99724caf4941d407 span_id=n002 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:11.763Z [billing-ledger] INFO  trace_id=14b3ce107f80e222 span_id=n003 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:14.339Z [billing-ledger] INFO  trace_id=828767efc2f91624 span_id=n004 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:16.915Z [billing-ledger] INFO  trace_id=940f1f836f99eee3 span_id=n005 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:17.975Z [billing-ledger] INFO  trace_id=92f09e2e8c662248 span_id=n006 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:20.426Z [billing-ledger] INFO  trace_id=483b7ffc050fec94 span_id=n007 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:22.399Z [billing-ledger] INFO  trace_id=ca3a0aac36098b2c span_id=n008 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:23.905Z [billing-ledger] INFO  trace_id=bd818319478da6bd span_id=n009 findBalance ACC-1xxxx ok (read path)
+2026-11-12T14:01:58.001Z [billing-ledger] WARN  trace_id=0000000000000000 span_id=c001 HikariPool-1 - Pool stats (total=20, active=20, idle=0, waiting=31)
+2026-11-12T14:02:11.310Z [billing-ledger] WARN  trace_id=9f8c12a7e4b501d8 span_id=c301 Acquiring lock on account ACC-98421
+2026-11-12T14:02:41.315Z [billing-ledger] ERROR trace_id=9f8c12a7e4b501d8 span_id=c302 java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 30000ms.
+    at com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:696)
+    at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:197)
+    at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112)
+    at com.retailcorp.billing.ledger.BillingLedgerService.recordTransaction(BillingLedgerService.java:142)
+    at com.retailcorp.billing.grpc.LedgerGrpcServer.syncLedger(LedgerGrpcServer.java:55)
+    at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+2026-11-12T14:02:44.002Z [billing-ledger] ERROR trace_id=1c44d09be2a7733f span_id=c910 java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 30000ms.
+    at com.retailcorp.billing.ledger.BillingLedgerService.recordTransaction(BillingLedgerService.java:142)
+2026-11-12T14:03:20.900Z [billing-ledger] WARN  trace_id=0000000000000000 span_id=c002 HikariPool-1 - Pool stats (total=20, active=20, idle=0, waiting=58)

@@ -1,0 +1,6 @@
+server:
+  port: 8443
+database:
+	host: db-cluster.internal.corp
+  port: "NOT_A_PORT_NUMBER"
+  pool-size: 50

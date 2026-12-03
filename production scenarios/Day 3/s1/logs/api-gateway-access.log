@@ -1,0 +1,7 @@
+2026-11-12T08:14:02.118Z gw-edge-01 GET  /health                      200 upstream=orders-api 0.004s
+2026-11-12T08:14:07.554Z gw-edge-01 POST /api/v1/orders                504 upstream=orders-api 30.001s auth=Bearer-valid  msg="upstream timed out (30000ms) waiting for response"
+2026-11-12T08:14:09.020Z gw-edge-01 GET  /api/v1/orders/9921           504 upstream=orders-api 30.002s auth=Bearer-valid  msg="upstream timed out (30000ms) waiting for response"
+2026-11-12T08:14:12.310Z gw-edge-01 GET  /api/v1/orders                401 upstream=orders-api 0.006s  auth=none          content-type=text/html  body="<pre>Unauthorized</pre>"
+2026-11-12T08:14:14.775Z gw-edge-01 GET  /api/v1/orders/explode        500 upstream=orders-api 0.007s  auth=Bearer-valid  content-type=text/html  body="<pre>Order store unavailable</pre>"
+2026-11-12T08:14:20.001Z gw-edge-01 WARN upstream orders-api: 38 connections open, 0 responses in last 30s for authenticated traffic
+2026-11-12T08:14:20.002Z gw-edge-01 WARN SLO breach: p99 latency 30.0s (target 0.8s); error budget 0%

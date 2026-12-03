@@ -1,0 +1,24 @@
+{
+  "ticket": "PRD-INC-102",
+  "participant": "<<YOUR_NAME>>",
+  "reproduction": {
+    "expectedDiscountGold200": "<<FILL: number the rule says GOLD / 200.00 should give>>",
+    "actualDiscountGold200": "<<FILL: number the defective implementation returns>>"
+  },
+  "defect": {
+    "language": "<<FILL: java | csharp | javascript - which implementation is wrong>>",
+    "file": "<<FILL: path of the defective file>>",
+    "offendingLine": "<<FILL: paste the exact line that causes the wrong value>>",
+    "concept": "<<FILL: name the programming concept (two words, e.g. type-related arithmetic problem)>>"
+  },
+  "whyOthersWork": {
+    "csharp": "<<FILL: what makes the C# line safe?>>",
+    "javascript": "<<FILL: what makes the JavaScript line safe?>>"
+  },
+  "languageMap": {
+    "javaConstantKeyword": "<<FILL: keyword used for constants in Discount.java>>",
+    "csharpConstantKeyword": "<<FILL: keyword used for constants in Discount.cs>>",
+    "javascriptConstantKeyword": "<<FILL: keyword used for constants in discount.js>>"
+  },
+  "fix": "<<FILL: one sentence - what did you change?>>"
+}

@@ -1,0 +1,18 @@
+{
+  "ticket": "PRD-INC-302",
+  "participant": "<<YOUR_NAME>>",
+  "errorPattern": {
+    "errorType": "<<FILL: JavaScript error class>>",
+    "failingExpression": "<<FILL: the exact expression that read a property of undefined (the one named in the 'rate' errors)>>"
+  },
+  "rootCause": "<<FILL: why does a partner webhook crash the calculator? One or two sentences>>",
+  "defensiveTechniques": [
+    "<<FILL: technique 1 (operator)>>",
+    "<<FILL: technique 2 (operator)>>"
+  ],
+  "defaults": {
+    "taxRate": "<<FILL: numeric default when tax is missing>>",
+    "zipCode": "<<FILL: fallback zip string when the address is missing>>"
+  },
+  "pitfall": "<<FILL: why is Number(undefined) ?? 0 NOT enough to protect the total?>>"
+}
