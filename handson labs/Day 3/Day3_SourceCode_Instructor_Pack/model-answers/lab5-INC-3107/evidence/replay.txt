@@ -1,5 +1,0 @@
-rules=../../../../tmp/claude-0/promotions-before.json loaded=3 coupon=FESTIVE10 subtotal=3497
-discount=350 total=3147
-rules=config/prod/promotions.json loaded=4 coupon=FESTIVE10 subtotal=3497
-TypeError: Cannot read properties of undefined (reading 'percent')
-    at applyPromotion (/home/claude/srcd3/retail-platform/services/orders-api/src/services/promoService.js:31:72)

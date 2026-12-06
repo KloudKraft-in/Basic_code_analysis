@@ -1,1 +1,0 @@
-2026-03-26T08:35:18.766Z ERROR [orders-api] req=req-40f150 POST /api/orders status=500 TypeError: Cannot read properties of undefined (reading 'percent')
